@@ -46,7 +46,18 @@ On each leg, compactness gives a subsequence of the bounded borrowing rates. If 
 
 ## Reproduction
 
-Use the pinned Lean 4.35.0 toolchain, prebuilt Mathlib at `56a005855ea17e0b0958f73ec801ae140b0a1679` and the matching comparator distribution including `leanexport`, `leanchecker` and `nanoda_bin`. This package excludes `.lake`. The wrappers in `scripts/env.sh` look for the toolchain at `.lake/sdk` (a link to the Lean 4.35.0 toolchain directory suffices) and otherwise at the elan path set there. They also expect the built cache in `.lake/packages`, bubblewrap at `.lake/bin/bwrap`, a Python 3 executable or link at `.lake/bin/python`, and directories `.lake/home`, `.lake/tmp` and `.lake/sdk`. Use a context permitting the read-only mounts. Retain the shared dependencies read-only. No dependency build is required.
+**Quick check from a fresh clone.** In this folder, with elan installed, run
+
+```bash
+lake exe cache get
+lake build
+lake build Challenge
+lake env lean Audit.lean
+```
+
+The first command downloads the prebuilt Mathlib at the pinned commit. The second compiles the 61 project modules and the default target `Solution`. The third compiles the statement file, which imports only Mathlib. The fourth prints the axioms of all 571 targets, which must be `propext`, `Classical.choice` and `Quot.sound` only. [CLEAN-CLONE.md](CLEAN-CLONE.md) records a run of these commands on a fresh clone.
+
+**Full acceptance.** The comparator and both kernel replays need further tools. Use the pinned Lean 4.35.0 toolchain, prebuilt Mathlib at `56a005855ea17e0b0958f73ec801ae140b0a1679` and the matching comparator distribution including `leanexport`, `leanchecker` and `nanoda_bin`. This package excludes `.lake`. The wrappers in `scripts/env.sh` look for the toolchain at `.lake/sdk` (a link to the Lean 4.35.0 toolchain directory suffices) and otherwise at the elan path set there. They also expect the built cache in `.lake/packages`, bubblewrap at `.lake/bin/bwrap`, a Python 3 executable or link at `.lake/bin/python`, and directories `.lake/home`, `.lake/tmp` and `.lake/sdk`. Use a context permitting the read-only mounts. Retain the shared dependencies read-only. No dependency build is required.
 
 From the project root, with the project build directory `.lake/build` absent, run
 

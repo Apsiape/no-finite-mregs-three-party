@@ -815,6 +815,10 @@
     {
       "filename": "anc/lean/scripts/verify-stage.sh",
       "usage": "ignore"
+    },
+    {
+      "filename": "anc/lean/CLEAN-CLONE.md",
+      "usage": "ignore"
     }
   ]
 }
