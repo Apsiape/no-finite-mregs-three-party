@@ -1,0 +1,36 @@
+⚠ [3025/3034] Built Mregs.Foundation (1.3s)
+warning: Mregs/Foundation.lean: imports `Mathlib.LinearAlgebra.Dimension.Finite` from package `mathlib`, which is designed for use with the module system; consider adding `module` to the start of this file
+warning: Mregs/Foundation.lean: imports `Mathlib.Algebra.BigOperators.Field` from package `mathlib`, which is designed for use with the module system; consider adding `module` to the start of this file
+warning: Mregs/Foundation.lean: imports `Mathlib.Analysis.SpecificLimits.Basic` from package `mathlib`, which is designed for use with the module system; consider adding `module` to the start of this file
+warning: Mregs/Foundation.lean: imports `Mathlib.LinearAlgebra.Dimension.Constructions` from package `mathlib`, which is designed for use with the module system; consider adding `module` to the start of this file
+warning: Mregs/Foundation.lean: imports `Mathlib.Tactic.Linarith` from package `mathlib`, which is designed for use with the module system; consider adding `module` to the start of this file
+warning: Mregs/Foundation.lean: imports `Mathlib.Tactic.FieldSimp` from package `mathlib`, which is designed for use with the module system; consider adding `module` to the start of this file
+warning: Mregs/Foundation.lean: imports `Mathlib.Tactic.Positivity` from package `mathlib`, which is designed for use with the module system; consider adding `module` to the start of this file
+warning: Mregs/Foundation.lean: imports `Mathlib.Tactic.Ring` from package `mathlib`, which is designed for use with the module system; consider adding `module` to the start of this file
+warning: Mregs/Foundation.lean: imports `Mathlib.Analysis.SpecialFunctions.Pow.Deriv` from package `mathlib`, which is designed for use with the module system; consider adding `module` to the start of this file
+warning: Mregs/Foundation.lean: imports `Mathlib.Analysis.SpecialFunctions.Pow.Asymptotics` from package `mathlib`, which is designed for use with the module system; consider adding `module` to the start of this file
+warning: Mregs/Foundation.lean: imports `Mathlib.Analysis.Calculus.Deriv.MeanValue` from package `mathlib`, which is designed for use with the module system; consider adding `module` to the start of this file
+warning: Mregs/Foundation.lean: imports `Mathlib.MeasureTheory.Integral.IntervalIntegral.FundThmCalculus` from package `mathlib`, which is designed for use with the module system; consider adding `module` to the start of this file
+warning: Mregs/Foundation.lean: imports `Mathlib.Analysis.Matrix.Order` from package `mathlib`, which is designed for use with the module system; consider adding `module` to the start of this file
+warning: Mregs/Foundation.lean: imports `Mathlib.Analysis.Matrix.Spectrum` from package `mathlib`, which is designed for use with the module system; consider adding `module` to the start of this file
+warning: Mregs/Foundation.lean: imports `Mathlib.Analysis.MeanInequalities` from package `mathlib`, which is designed for use with the module system; consider adding `module` to the start of this file
+warning: Mregs/Foundation.lean: imports `Mathlib.Analysis.Convex.SpecificFunctions.Basic` from package `mathlib`, which is designed for use with the module system; consider adding `module` to the start of this file
+✔ [3026/3035] Built Mregs.Profile (3.9s)
+✔ [3027/3036] Built Mregs.Accounting (2.5s)
+✔ [3028/3036] Built Mregs.Schmidt (2.7s)
+✔ [3029/3036] Built Mregs.Certificate (3.5s)
+✔ [3030/3036] Built Mregs.Integral (1.5s)
+✔ [3031/3037] Built Mregs.Independence (2.5s)
+✔ [3032/3038] Built Mregs.Tensor (2.8s)
+✔ [3033/3039] Built Mregs.Cost (2.1s)
+✔ [3034/3040] Built Mregs.Compression (2.4s)
+✔ [3035/3041] Built Mregs.Atoms (1.7s)
+✔ [3036/3042] Built Mregs.Bell (5.2s)
+✔ [3038/3045] Built Mregs.State (2.0s)
+✔ [3039/3045] Built Mregs.Measurement (1.8s)
+✔ [3040/3045] Built Mregs.Exact (2.7s)
+✔ [3041/3045] Built Mregs.Jensen (2.5s)
+✔ [3042/3045] Built Mregs.Entropy (2.9s)
+✔ [3043/3045] Built Mregs.Physical (2.4s)
+✔ [3044/3045] Built Solution (1.3s)
+Build completed successfully (3045 jobs).

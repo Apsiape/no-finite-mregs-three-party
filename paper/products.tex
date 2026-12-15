@@ -1,0 +1,102 @@
+\section{Products of a fixed list}\label{sec:products}
+
+Write $\rho_i^g=(g_i)_{AB}$. For each entry choose a product $\mathcal M_i$ of two local informationally complete measurements. Locally mix uniformly the computational basis with the bases obtained by replacing each pair $j<l$ in turn by $(\ket j\pm\ket l)/\sqrt2$ or $(\ket j\pm\ii\ket l)/\sqrt2$, where $\ii^2=-1$. Record the basis and outcome. The probabilities determine both parts of each off-diagonal entry and all diagonal entries. Products of the local effects span all bipartite Hermitians. With $\mathsf D_{\cl}$ denoting classical relative entropy, put
+\begin{equation}\label{cert}
+ u_i=U(\rho_i^g),\quad
+ v_i=\min_{\sigma\in\Sep}\Dc{\mathcal M_i\rho_i^g}{\mathcal M_i\sigma},\quad
+ K=\max\big(\{1\}\cup\{u_i/v_i:v_i>0\}\big).
+\end{equation}
+Compactness and lower semicontinuity give a minimum, finite by comparison with the maximally mixed state. Tomography gives $v_i>0$ on entangled marginals. Both values vanish on separable ones, so $u_i\le K v_i$ for all $i$.
+
+\begin{lem}[Collective comparison]\label{collective}
+Writing $\rho_{\ac}=G(\ac)_{AB}$, one has
+\begin{equation}\label{sum}
+ U(\rho_{\ac})\le\sum_i a_i u_i\le K\sum_i a_i v_i\le K V(\rho_{\ac}).
+\end{equation}
+\end{lem}
+\begin{proof}
+Subadditivity proves the first inequality. To prove the last we adapt the conditioning argument of Piani~\cite[Theorem~1 and Remark~1]{piani}. Enumerate the slots as $i_1,\ldots,i_{\ell_{\rm tot}}$, including repetitions. Take a feasible $T$ with global witness $\sigma$ separable between the two laboratories. Measure each slot by its designated measurement. Denote the outcome laws on $\rho_{\ac},T,\sigma$ by $\mathsf P,\mathsf R,\mathsf Q$ respectively, allowing $\mathsf R$ to have mass below one. Each joint effect $\mathsf M_z$ has positive partial transpose. Thus
+\[
+ \mathsf R_z=\tr (\mathsf M_z)^\Gamma T^\Gamma
+ \le\tr (\mathsf M_z)^\Gamma\sigma^\Gamma=\mathsf Q_z .
+\]
+
+For a history $h$ before slot $j$ the product input has next law $\mathcal M_{i_j}\rho_{i_j}^g$. For the witness write $\sigma=\sum_l w_l\sigma_l^A\otimes\sigma_l^B$, with correlations allowed among slots inside each laboratory. Let $A_{lh},B_{lh}$ be the unnormalized residual local operators for term $l$ after history $h$. For each history of positive witness probability,
+\begin{align*}
+ \mathsf Q(h)&=\sum_l w_l\tr A_{lh}\tr B_{lh},\\
+ \sigma_{\mid h}
+ &=\sum_l\frac{w_l\tr A_{lh}\tr B_{lh}}{\mathsf Q(h)}
+       \frac{A_{lh}}{\tr A_{lh}}\otimes\frac{B_{lh}}{\tr B_{lh}}\in\Sep,\\
+ \mathsf Q_j(\cdot\mid h)&=\mathcal M_{i_j}\big((\sigma_{\mid h})_{\text{slot }j}\big).
+\end{align*}
+Omit zero weights. A history with $\mathsf P(h)>0=\mathsf Q(h)$ already gives infinite divergence. Otherwise the next marginal is separable. Data processing and the chain rule give
+\begin{align}
+ \D{\rho_{\ac}}{T}
+ &\ge\sum_{z:\mathsf P_z>0}\mathsf P_z\log(\mathsf P_z/\mathsf R_z)
+ \ge\Dc{\mathsf P}{\mathsf Q}\notag\\
+ &=\sum_j\sum_{h:\mathsf P(h)>0}\mathsf P(h)
+    \Dc{\mathcal M_{i_j}\rho_{i_j}^g}{\mathsf Q_j(\cdot\mid h)}
+ \ge\sum_j v_{i_j}=\sum_i a_i v_i .\label{chain}
+\end{align}
+Take the infimum over $T$ to obtain the claim.
+\end{proof}
+
+\begin{lem}[Shared axes and separable effects]\label{shared}
+For any slot measurements with separable effects, define $v_i$ by~\eqref{cert} using these measurements. Then $V(\rho_{\ac})\ge\sum_i a_i v_i$. The full chain~\eqref{sum} holds with any upper bounds on $u_i$ and nonnegative lower bounds on $v_i$ for which $u_i\le K v_i$ holds after replacement for every $i$, with finite $K\ge1$.
+\end{lem}
+\begin{proof}
+Expand each effect as a finite sum of positive products. The joint effect still has positive partial transpose. For each history the residual operator on unmeasured slots is a sum of product terms, one for each term of the expanded history effect and each term of the witness. Normalization therefore gives a separable mixture exactly as above. Shared choices made independently for each slot and classical grouping of outcomes give effects of this form. This proves the last comparison by~\eqref{chain}. Merging all outcomes gives $v_i=0$ even for an entangled marginal, so the middle step needs its hypothesis.
+
+For general outcomes take finite partitions. Classical divergence is the supremum over these partitions. For any $t<v_i$, the open sets of separable states with partition divergence above $t$ cover $\Sep$. A finite subcover and common refinement give one partition working for all of $\Sep$. Thus the finite bounds approach the claimed bound.
+\end{proof}
+
+\begin{proof}[Proof of Theorem~\ref{thmc}]\label{proofC}
+Apply Lemma~\ref{output} to $Z$ on each leg. Divide by each block size and take limits to get $s_D\ge\sum_i z_i Z(g_i)\ge s_D$. Repeat with $Z+V$ forward and $Z+U$ backward and cancel this common entropy. By Proposition~\ref{sep} and Lemma~\ref{collective} the outer bounds come from the reverse and forward legs respectively. The middle step uses $z_i\ge0$.
+\[
+ c_0\le\sum_i z_i u_i\le K\sum_i z_i v_i\le K b_D .
+\]
+This contradicts the stated threshold (Figure~\ref{slope}).
+\end{proof}
+
+\begin{figure}[ht]
+\centering
+\begin{tikzpicture}[x=1cm,y=1cm,font=\small]
+ \fill[sea!10] (0,0)--(7,0)--(7,3.5)--cycle;
+ \fill[rust!12] (0,2.4) rectangle (2.8,3.85);
+ \draw[rust,thick,dashed] (0,2.4)--(2.8,2.4)--(2.8,3.85);
+ \draw[sea,very thick] (0,0)--(7,3.5);
+ \draw[->] (0,0)--(7.65,0) node[right] {$x=\sum_i z_i v_i$};
+ \draw[->] (0,0)--(0,4.05) node[above] {$y=\sum_i z_i u_i$};
+ \node[left] at (0,2.4) {$c_0$};
+ \node[below] at (2.8,0) {$b_D$};
+ \draw[black!55,densely dotted] (2.8,0)--(2.8,2.4);
+ \node[rust,align=center] at (1.4,3.125) {required\\for $\Psi_D$};
+ \node[sea,align=center] at (5.2,1.1) {allowed by\\the list};
+ \node[sea,rotate=26.565,above=4pt] at (5.25,2.625) {slope $K$};
+ \draw[<->,thick] (2.8,1.44)--(2.8,2.36);
+ \node[left] at (2.72,1.91) {$c_0-Kb_D$};
+\end{tikzpicture}
+\caption{Theorem~\ref{thmc} after matching the cut entropy, with axes scaled separately. The forward conversion requires $x\le b_D$ and the reverse requires $y\ge c_0$. The list imposes $y\le Kx$, leaving a gap when $K b_D<c_0$.}\label{slope}
+\end{figure}
+
+A smaller $K$ widens this gap. For a specific list we can tailor the tests using Lemma~\ref{shared}.
+
+\subsection{An explicit measurement for five states}
+\begin{cor}\label{five}
+The list $\{\EPR_{AB},\EPR_{AC},\EPR_{BC},\GHZ,\Wt\}$ fails in ordinary reversible generation of $\Psi_D$ for every $D\ge83$, even with sublinear quantum communication.
+\end{cor}
+\begin{proof}
+Only $\EPR_{AB}$ and $\Wt$ have entangled $AB$ marginals. The other three entries have separable $AB$ marginals, so $u_i=v_i=0$ for any measurement. Let $Q$ project onto $\ket{\Phi_+}$ for the pair and onto $(\ket{01}+\ket{10})/\sqrt2$ for $\Wt$, where
+$\rho_{\Wt}^g=\proj{00}/3+2Q/3$.
+
+Measure the same uniformly chosen Pauli axis $\sigma_j$ locally. Accept the sign $e_j$ predicted by $Q$. Since $4Q=I+\sum_j e_j\sigma_j\otimes\sigma_j$, averaging $(I+e_j\sigma_j\otimes\sigma_j)/2$ gives $(I+2Q)/3$. Separable states have Bell overlap at most $1/2$ and pass with probability at most $2/3$. The pair and $\rho_{\Wt}^g$ pass with probabilities $1$ and $7/9$. Minimizing binary divergence against probabilities at most $2/3$ gives the lower bounds
+\[
+ v_{\EPR}=\log(3/2),\qquad
+ v_{\Wt}=\tfrac79\log(7/6)+\tfrac29\log(2/3).
+\]
+Dephasing the pair in a Schmidt basis gives $u_{\EPR}\le1$. For $\Wt$, average two copies of the same local vector $\sqrt{2/3}\ket0+e^{\ii\phi}\sqrt{1/3}\ket1$ over the three cube roots $e^{\ii\phi}$ of unity. The separable mixture has weights $4/9,4/9,1/9$ on $\ket{00}$, the Bell vector of $Q$, and $\ket{11}$, respectively. Hence
+\[
+ u_{\Wt}\le\tfrac13\log(3/4)+\tfrac23\log(3/2)=\tfrac13\log(27/16)<6v_{\Wt} .
+\]
+The strict inequality is $27/16<(7/6)^{14}(2/3)^4$. Also $1<6v_{\EPR}$, so $K=6$ works for these Pauli tests. The proof of Theorem~\ref{thmc} uses $K$ only through the chain~\eqref{sum}, which Lemma~\ref{shared} supplies for these tests with $K=6$, so the conclusion of Theorem~\ref{thmc} holds with $K=6$. By~\eqref{split} use $\log(1+2/D)$ for $b_D$ in Theorem~\ref{thmc}. For $D\ge83$ we have $6\log(1+2/D)\le6\log(85/83)<c_0$ since $3\cdot85^{12}<4\cdot83^{12}$.
+\end{proof}

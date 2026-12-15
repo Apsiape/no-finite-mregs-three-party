@@ -1,0 +1,14 @@
+\section{Reproducing the checks}\label{checks}
+
+In the \hyperref[archive]{archive}'s ancillary directory run \mbox{\texttt{python -I -B run.py}} with Python 3.11 or later, assertions enabled and the standard library. It compares five outputs with the supplied text. Replace \texttt{run.py} with a program name for one check.
+
+\begin{itemize}
+\item \texttt{evaluation.py} checks the cleared polynomial identities in~\eqref{weights} for both signs, derivative numerators, the stationary value, all four Gram entries and the example after Proposition~\ref{exact}. It compares all eight swapped amplitudes and checks~\eqref{bellsum} at $p=3/2$. A reversed off-diagonal sign must fail.
+\item \texttt{independence.py} encloses the entries of
+$[A_{j/(k+2)}(1+i/(k+2))]_{i,j=1}^{k+1}$ for $1\le k\le8$ and excludes zero from each determinant interval. It checks~\eqref{sandwich} for $d=1/5,2/5,4/5$ at $p=1+1/b$ with $b=2,5,10,20,40,64$. For $p=1+a/b$ it sets $r=x^b$ in~\eqref{stationary}, bisects in $x$ and bounds logarithms by the $2\operatorname{arctanh} z$ series with a geometric tail bound. All bounds are rational. Repeating the first row in place of the last must give an interval containing zero.
+\item \texttt{arithmetic.py} compares the partial transpose eigenvalue formulas at $D=2,3,4,8,16,64,256,1024$ and counts balanced crossings at $D=2,4,8,12$.
+\item \texttt{matrices.py} checks positivity of $\sigma_+^\Gamma\pm\frac{D-1}{D+1}\alpha_D^\Gamma$ and $R_D^\Gamma\pm\alpha_D^\Gamma$ by rational elimination for $2\le D\le9$, checks all 24 permutation coefficients of~\eqref{swap} and tests oriented amplitudes for even $4\le D\le10$.
+\item \texttt{verify.py} tests the measurement rules in \texttt{protocol.py}. It enumerates all tomography bases through dimension 16, both Bell tests over every axis and outcome, and every subset, pair and orientation for even $2\le D\le14$. It checks the three-phase average, the acceptance probabilities, rational comparisons in Corollary~\ref{five} and~\eqref{row}, and scalar identities for $R_D^\Gamma$ and $\eta_D^\Gamma$ at $3\le D\le512$. The basis and Pauli tests use small Gaussian integers represented exactly. The program must reject a missing phase correction and a reversed $Y$ sign.
+\end{itemize}
+
+The expected final line is \texttt{All five checks passed.} For example, at $k=8$ the determinant is negative and its absolute value is at least $2^{-118}$. The enclosures certify finite samples. The proofs for real parameters and unbounded block lengths are analytic.

@@ -1,0 +1,115 @@
+\section{A marginal bound uniform in an extra state}\label{sec:comparison}
+
+A measurement at $C$ can leave $AB$ more entangled in every branch. Measuring GHZ in the $\ket{\pm}=(\ket0\pm\ket1)/\sqrt2$ basis at $C$ turns a separable marginal into a Bell pair, at a cost of one bit of entropy at $C$. We use the entropy accounting of Linden et al.~\cite[Eq.~(22) and discussion thereafter]{lpsw} for comparison operators whose traces can be less than one.
+
+We use the same label for a pure state and its projector. For a state $\rho$ and $T\ge0$ put
+\[
+ \D{\rho}{T}=\tr\rho(\log\rho-\log T),
+\]
+with value $+\infty$ unless $\operatorname{supp}\rho\subseteq\operatorname{supp}T$. Rescaling $T$ by $w>0$ subtracts $\log w$. Thus data processing under channels follows by normalizing $T$. Write $S$ for von Neumann entropy and $h_2$ for binary entropy.
+
+\subsection{Which comparison sets work?}
+
+In each pair of finite dimensions let $\cB$ be a convex set of positive operators of trace at most one, containing all normalized separable states $\Sep$ across $A:B$. Require closure under tensor products and the following property for each local instrument $(\Lambda_j)$ on $A$ or $B$, including changes of dimension. For $T\in\cB$ there are $\omega_j\ge0$ with $\sum_j \omega_j\le1$ and $\Lambda_j(T)\in \omega_j\cB$ in the respective output spaces. We also require local partial traces to preserve feasibility. This follows from the instrument property for sets closed under scaling down, and directly for $\Sep$.
+
+Define the divergence, the cut entropy and their sum by
+\begin{equation}\label{generic}
+ \cut(\rho)=\inf_{T\in\cB}\D{\rho}{T},\quad
+ Z(\psi)=S(\psi_C)=S(\psi_{AB}),\quad
+ \cf(\psi)=Z(\psi)+\cut(\psi_{AB}).
+\end{equation}
+Normalization of the second argument gives the lower bound $0\le\cut(\rho)$. Comparison with the maximally mixed state gives $\cut(\rho)\le\log\dim(AB)-S(\rho)$. In particular, $0\le\cf(\psi)\le\log L$ for total dimension $L$.
+
+\begin{lem}[Local instruments]\label{mon}
+Both $Z$ and $\cf$ are monotone on average on pure branches. The sum $\cf$ is subadditive on arbitrary tensor products.
+\end{lem}
+\begin{proof}
+Entropy concavity on the unmeasured side of the cut proves the assertion for $Z$. For a move at $A$ or $B$, put $\rho=\psi_{AB}$, $\Lambda_j(\rho)=w_j\rho_j$ and $T_j=\Lambda_j(T)$. Retaining the outcome as a classical flag and using the block form of the logarithm gives
+\begin{equation}\label{flag}
+ \D{\rho}{T}\ge \sum_j w_j\log(w_j/\omega_j)+
+ \sum_j w_j\D{\rho_j}{T_j/\omega_j}\ge\sum_j w_j\cut(\rho_j).
+\end{equation}
+The log-sum inequality makes the first sum nonnegative. Omit zero-probability branches. If $w_j>0=\omega_j$, then $T_j=0$ and the input divergence is infinite by data processing. Thus it suffices to use the display for finite input divergence. Take the infimum over $T$.
+
+For a move at $C$ the new marginals average to $\rho$. On pure branches the sum in~\eqref{generic} is a concave function of the marginal, since
+\begin{equation}\label{mix}
+ S(\rho)+\cut(\rho)=\inf_{T\in\cB}(-\tr\rho\log T).
+\end{equation}
+Mixing $T$ with a vanishing fraction of the maximally mixed state permits restriction to full rank. This proves the remaining monotonicity. Tensoring comparison operators proves subadditivity by additivity of relative entropy on products.
+\end{proof}
+
+\subsection{The cost of a change with a spectator present}
+
+Call a pure triple $Y$ left untouched in the three laboratories a \emph{spectator}. We need a bound on the increment
+$\Delta_Y\cf(\psi)=\cf(\psi\otimes Y)-\cf(Y)$ that stays useful for arbitrarily large $Y$.
+Partial trace on $AB$ and subadditivity give
+\begin{equation}\label{inc}
+ Z(\psi)\le\Delta_Y\cf(\psi)\le\cf(\psi).
+\end{equation}
+There is equality throughout when $\psi_{AB}$ is separable. A local isometry preserves $\cf$, since a local channel can undo it on its image.
+
+\begin{lem}[Uniform continuity]\label{continuity}
+For $\psi,\psi'$ of total dimension $L$ and trace distance $t$,
+\[
+ |\Delta_Y\cf(\psi)-\Delta_Y\cf(\psi')|\le 2f_L(t),\qquad
+ f_L(t)=t\log L+(1+t)h_2\bigl(t/(1+t)\bigr).
+\]
+The bound for $Z$ alone is $f_L(t)$. Neither estimate counts the dimension of $Y$.
+\end{lem}
+\begin{proof}
+Fix a bipartite spectator marginal $\sigma$. Discarding the varied registers and tensoring candidates give
+\[
+ 0\le J_\sigma(\rho):=\cut(\rho\otimes\sigma)-\cut(\sigma)\le\cut(\rho)\le\log L .
+\]
+For $\bar\rho=(1-\delta)\rho_0+\delta\rho_1$, let an overbar on values denote their weighted average. Joint convexity and convexity of $\cB$ give the upper bound below. Concavity in~\eqref{mix} on the product with $\sigma$ and entropy of mixing give the lower bound. Thus
+\[
+ \overline{J_\sigma}-h_2(\delta)\le J_\sigma(\bar\rho)\le\overline{J_\sigma},
+ \qquad \overline S\le S(\bar\rho)\le\overline S+h_2(\delta).
+\]
+Following Winter~\cite[Lemma~7 and proof of Corollary~8]{winter}, write $\rho-\rho'=t(\omega_+-\omega_-)$ at distance $t>0$, with normalized positive and negative parts. Evaluate both bounds at
+\[
+ \frac{\rho+t\omega_-}{1+t}=\frac{\rho'+t\omega_+}{1+t}.
+\]
+After multiplication by $1+t$ this gives
+\[
+ J_\sigma(\rho)-J_\sigma(\rho')\le
+ t[J_\sigma(\omega_+)-J_\sigma(\omega_-)]+(1+t)h_2(t/(1+t))\le f_L(t).
+\]
+Exchange the states for the other direction. The entropy bounds give the same modulus. Reduction contracts trace distance, and $f_L$ is increasing and concave, as seen by writing its second term as $(1+t)\log(1+t)-t\log t$. Add the two estimates with $\sigma=Y_{AB}$.
+\end{proof}
+
+\begin{lem}[Whole-output error]\label{output}
+Suppose a protocol on $\psi$ has output $\Omega$ of dimension $L$ with squared fidelity $\bra\varphi\Omega\ket\varphi\ge1-\eps$ to a pure target, $0\le\eps\le1$. For every untouched $Y$,
+\begin{equation}\label{budget}
+ \Delta_Y\cf(\varphi)\le\Delta_Y\cf(\psi)+2f_L(\sqrt\eps)
+\end{equation}
+under LOCC. An extra pure input $\chi$ adds at most $\cf(\chi)$ on the right. For $Z$ replace $2f_L$ by $f_L$ and $\cf(\chi)$ by $Z(\chi)$.
+\end{lem}
+\begin{proof}
+\emph{Finite rounds and discards.}
+First take a finite LOCC protocol. Refine each local operation into individual Kraus outcomes, using the original outcome for subsequent decisions. A pure input then remains pure along each refined branch. Before throwing away a local register, measure it in an orthonormal basis. Summing the resulting rank-one branches implements the partial trace. Thus the designated output is exactly $\Omega=\sum_j w_j\proj{\varphi_j}$, with all $\varphi_j$ in the target space of dimension $L$.
+
+\emph{One error bound for all spectators.}
+Run this refinement with $Y$ untouched. Each child still factors from $Y$. Apply Lemma~\ref{mon} at every node, multiply by the probability of reaching that node and sum. Intermediate values cancel. Subtracting $\cf(Y)$ gives
+\[
+ \sum_j w_j\Delta_Y\cf(\varphi_j)\le\Delta_Y\cf(\psi).
+\]
+Write $t_j$ for the trace distance from $\varphi_j$ to $\varphi$. For pure states,
+\[
+ \left(\sum_j w_jt_j\right)^2\le\sum_j w_jt_j^2
+ =\sum_j w_j(1-|\langle\varphi|\varphi_j\rangle|^2)
+ =1-\bra\varphi\Omega\ket\varphi\le\eps .
+\]
+Lemma~\ref{continuity} bounds the shortfall in the average by $2\sum_j w_j f_L(t_j)\le2f_L(\sqrt\eps)$ by concavity. Both estimates are uniform in $Y$. By subadditivity, $\Delta_Y\cf(\psi\otimes\chi)\le\Delta_Y\cf(\psi)+\cf(\chi)$. The argument for $Z$ uses its smaller modulus.
+
+\emph{Closure.}
+For a limit protocol take a finite approximation within trace distance $\delta$ on the designated registers. Testing the target projector raises the squared infidelity by at most $\delta$. The same approximation works for every $Y$, since tensoring with $Y$ preserves trace distance. Use the preceding estimate with $\min(1,\eps+\delta)$ and let $\delta\downarrow0$ at fixed $L$. Vanishing squared infidelity and vanishing trace distance to a pure state are equivalent~\cite[Theorem~1]{fvdg}.
+\end{proof}
+
+\paragraph{Quantum messages.}
+For a budget of $q_{\rm msg}$ qubits, supply that many GHZ states. When a link is requested, the third party measures one GHZ qubit in the $\ket{\pm}$ basis. A phase correction leaves a Bell pair on the chosen link. Teleportation~\cite{teleport} simulates the next qubit, including its correlations with the other registers. The link may depend on earlier outcomes. Unused states can be discarded. Each GHZ costs one by~\eqref{inc}, so the penalty in~\eqref{budget} is at most
+\[
+ 2 f_L(\sqrt\eps)+q_{\rm msg}=o(n)
+ \quad\text{if }\log L=O(n),\quad\eps\to0,\quad q_{\rm msg}=o(n).
+\]
+The estimate is uniform even for spectators of superexponential dimension.

@@ -1,0 +1,22 @@
+\section{Scope of the Lean verification}\label{app:lean-proof}
+
+The machine-checked results are Theorem~\ref{thma}, Corollary~\ref{noregs} and Theorem~\ref{thmb}. The verification includes the values~\eqref{profile} on the states $X_d$ of~\eqref{stateX}. No external mathematical result enters as a named hypothesis.
+
+\paragraph{Exchanges.}
+Each leg of~\eqref{twolegs} has its own sequence of block sizes. All four gross counts per copy stay bounded. Only the two differences per copy must converge to the same vector $\net$, whose entries may be negative. The error is half the trace norm of the difference on the entire designated output. The quantum communication budget is sublinear on every branch. The proof pays for a budget of $q$ qubits with $q$ Bell pairs on each of the three links, used by teleportation in either direction. The GHZ allowance of Section~\ref{sec:comparison} is an alternative.
+
+For ordinary generation both borrowed counts vanish identically. Each target uses one finite sublist for both sequences, including types used at zero limiting rate. The bound rules out every finite generating set and hence every finite set of least cardinality.
+
+\paragraph{The measures.}
+The proof derives the local and spectator estimates needed from Lemmas~\ref{mon} and~\ref{continuity} for the comparison sets of Lemma~\ref{ballp}. The two Bell directions in Lemma~\ref{scalar} and the compression in Lemma~\ref{compression} give Proposition~\ref{exact} with an arbitrary spectator. In place of the diagonal subsequence in~\eqref{measure}, the proof takes an ultrafilter limit of finite-box averages of the same kind, letting the list of directions grow over finite sets. A unit shift changes only two faces of a box. The vanishing boundary error gives full additivity, and every constant increment survives the limit. This fixes the GHZ value and~\eqref{profile}. No uniqueness is asserted on general triples. For Lemma~\ref{output} the proof uses a threshold estimate on the mean squared error, so the constant in~\eqref{budget} is not verified.
+
+\paragraph{Instruments.}
+Local operations are completely positive maps with a trace-preserving sum. Each result may select a different continuation and a different final format. For general outcomes the output depends measurably on the outcome, as in Section~\ref{exchange}. One may request any finite set of disjoint measurable events with one format per event. The corresponding unnormalized density matrices must be simultaneous trace-distance limits of finite LOCC protocols that discard all other outcomes.
+
+To pass to the integral, approximate the value at a pure state from below by a linear function of its projector. Such a bound passes through a classical flag even when the individual Kraus outcomes are hidden. Countably many bounds suffice across all formats. Selecting a sufficiently accurate bound at each outcome gives measurable cells. Exhausting these cells proves integrability and monotonicity on average. The continuity estimate is uniform after division by $1+\log L$.
+
+\paragraph{Counting.}
+The global measures give an analogue of~\eqref{balanceX}, namely $E_p(\psi)=\sum_i z_i E_p(g_i)$. Convergent subsequences of the bounded gross rates can be taken independently on the two legs. Their separate limits cancel. Every admitted profile therefore lies in a space of dimension at most $k$. The bounds~\eqref{sandwich} and~\eqref{deficit} give the independence in Corollary~\ref{indepX}, so at most $k$ overlaps are admitted.
+
+\paragraph{Scope and reproduction.}
+Theorems~\ref{thmc} and~\ref{thmd}, Lemma~\ref{linear}, Corollaries~\ref{rank}, \ref{bells} and~\ref{symmetry}, and Sections~\ref{sec:anti}--\ref{sec:signed} (including Corollaries~\ref{five}, \ref{large} and~\ref{catalyst}) are outside the verification. The Lean project is in the directory \texttt{anc/lean} of the \hyperref[archive]{archive} and at \href{https://github.com/Apsiape/no-finite-mregs-three-party/tree/v2.1.0/paper/anc/lean}{\nolinkurl{github.com/Apsiape/no-finite-mregs-three-party}}, tag \texttt{v2.1.0}. Its README gives the toolchain: Lean 4.35.0, Mathlib revision \texttt{56a0058} and the checking tools. Verify the SHA-256 manifest and run \texttt{bash scripts/accept.sh} with a clean project build directory. The comparator checks two compilations of shared proof source, one modular and one with only Mathlib imports. The Lean kernel and Nanoda replay the exported proofs. The only permitted axioms are propositional extensionality, classical choice and soundness of quotients.

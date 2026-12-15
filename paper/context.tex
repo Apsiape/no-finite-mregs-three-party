@@ -1,0 +1,92 @@
+\section{Earlier proposals and the cost of a round trip}\label{sec:context}
+
+Bennett et al.\ reported no known upper bound on the size of an MREGS for more than two parties~\cite[abstract and Sec.~III.B]{bprst}. Linden, Popescu, Schumacher and Westmoreland excluded reversible conversion of GHZ to a combination of Bell pairs. When one party acts, the other two can gain at most as much relative entropy of entanglement as the acting party loses in entropy~\cite[Eq.~(22)]{lpsw}.
+
+Galv\~ao, Plenio and Virmani showed that asymptotic additivity of the relative entropy of entanglement for two-qubit states would rule out GHZ and the three Bell links as an MREGS for three qubits~\cite[Theorem~1 and Sec.~IV]{gpv}. Ac\'{\i}n, Vidal and Cirac excluded this list even with signed balances in higher dimensions, using purifications of entangled edge states with positive partial transpose (PPT). They asked \textquotedblleft whether a finite MREGS exists for three-partite states\textquotedblright~\cite[Eqs.~(7)--(14), (32) and p.~4]{avc}. Under PPT-preserving operations, Ishizaka and Plenio excluded reversible generation of GHZ from W and the Bell links~\cite[Eqs.~(12)--(17)]{ip}. They and Smolin, Verstraete and Winter noted that infinitely many resources might be necessary~\cite[p.~1]{ip}, \cite[p.~1]{svw}. Horodecki et al.~\cite[p.~51]{hhhh} and, in a 2024 preprint, Horodecki, Rudnicki and \.Zyczkowski~\cite[Sec.~III.D, p.~13]{hrz} describe the three-qubit MREGS as unknown. Locators refer to the linked preprints where available.
+
+\clearpage
+\paragraph{One-way communication.}
+On slide~20 of his \hyperref[brandao]{Cambridge talk}, Brand\~ao states that there is no finite MREGS for three qubits when messages follow $A\to B\to C$. His proof sketch (slides~24--31) uses the fact that $C$ cannot send messages back. Tracing out $C$ then leaves a one-way protocol from $A$ to $B$, which preserves extendibility of the $AB$ marginal to any given number of copies of $B$. As Brand\~ao notes on \href{https://web.archive.org/web/20260606224230id_/http://fernandobrandao.org/mregs-cambridge.pdf\#page=34}{slide~34}, general LOCC need not preserve this property. The statement for unrestricted communication on \href{https://web.archive.org/web/20260606224230id_/http://fernandobrandao.org/mregs-cambridge.pdf\#page=35}{slide~35} assumes a conjecture about bipartite mixed states and concerns $3\times3\times2$ systems. Theorem~\ref{thma} allows general LOCC and sublinear quantum communication for three-qubit targets.
+
+\paragraph{The Rohrlich states.}\label{rohrlich}
+Linden, Popescu, Schumacher and Westmoreland considered~\eqref{stateX} with the parties relabeled. They proposed extracting $h_2(\lambda_-)$ GHZ states and $1-h_2(\lambda_-)$ Bell pairs on $AB$ per copy, where $h_2$ denotes binary entropy~\cite[Eq.~(26) and following paragraph]{lpsw}. Groisman, Linden and Popescu excluded the standard concentration method for this proposal. They stressed that this \textquotedblleft does not however settle the question\textquotedblright~\cite[abstract, Eqs.~(19)--(21) and pp.~6--7]{glp}.
+
+Smolin, Verstraete and Winter achieved the optimal GHZ rate $h_2(\lambda_-)$ with no Bell output. They left open whether the joint yield in their Eq.~(5) is achievable~\cite[Example~10]{svw}. Vrana and Christandl revisited GHZ distillation for the same family~\cite[Eq.~(96) and following paragraph]{vc}. In both papers take the weight of $\ket{\Phi_+}$ to be $\lambda_-$. After relabeling the parties, a bit flip at $C$ and a phase flip at $A$ give~\eqref{stateX}. Theorem~\ref{thma} rules out a finite list for the whole family. Corollary~\ref{symmetry} rules out the proposed reversible exchange at every interior overlap.
+
+\subsection{Which measures distinguish the states?}
+
+The reversible superpositions of Vidal, D\"ur and Cirac have branch supports orthogonal at every laboratory~\cite[Eq.~(7)]{vdc}. In~\eqref{stateX} the records overlap at $C$. The quantum functionals of Christandl, Vrana and Zuiddam are monotone under tensor restriction, the order given by local linear maps~\cite[Theorem~3.30 and Corollary~3.31]{cvz}. Since invertible local maps connect every two $X_d$, these functionals are constant on the family.
+
+\paragraph{Why the error criterion matters.}
+Jensen and Vrana study exact outputs with a constraint on success probability~\cite[Theorems~2.16 and~3.1]{jv}. Their spectral points include Vrana's family~\cite[Theorem~1.1]{vfamily}. For scaling exponent $\alpha<1$ the normalized logarithm on $\sum_j\sqrt{w_j}\ket{jjj}$ gives the R\'enyi entropy of $w$~\cite[Proposition~3.2]{jv}. With weight $1-1/n$ and $2^n$ further weights $1/(n2^n)$, it is at least $n-\alpha\log n/(1-\alpha)$. The log dimension is $O(n)$ and the distance to a product is $1/\sqrt n$, violating asymptotic continuity. At $\alpha=1$ the spectral point is constant on normalized states~\cite[Proposition~3.6]{jv}.
+
+For Vrana's family the smoothed limits of Bug\'ar are weighted sums of marginal entropies~\cite[Corollary~4.7 and Remark~4.8]{bugar}. Multipartite squashed entanglement also reduces to local entropies here. Every extension of a pure state factors, so the conditional multipartite information in Yang et al.~\cite[Definition~3, Eq.~(29)]{sq} equals $S_A+S_B+S_C$. All such linear combinations agree with the Bell rates in Section~\ref{intro}.
+
+Vrana characterized assisted vanishing-error rates between pure states by normalized, fully additive, asymptotically continuous measures monotone on average under LOCC~\cite[Theorem~1.1]{vdual}. The explicit three-party examples he gives on page~16 are marginal entropies. He asks for a measure whose three Bell values sum to a number other than two. Corollary~\ref{bells} answers this question for every $1<p<2$.
+
+\clearpage
+\subsection{What can be recovered?}
+
+Failure of exact rate balance leaves a quantitative question. How many copies can be recovered if all that passes between the protocols is a product of generators? For an integer $D\ge3$, let $C$ store an unordered pair from $1,\dots,D$ and set
+\begin{equation}\label{state}
+ \ket{\Psi_D}=\binom D2^{-1/2}\sum_{i<j}
+       \frac{\ket{ij}-\ket{ji}}{\sqrt2}\otimes\ket{\{i,j\}}_C.
+\end{equation}
+Put $s_D=\log\binom D2$, $b_D=\log[(D+1)/(D-1)]$ and $c_0=\half\log(4/3)$.
+For each generator let $u_i$ be the relative entropy of its $AB$ marginal to the separable states. Fix a product of two local informationally complete measurements for this entry. Let $v_i$ be the minimum classical relative entropy from the measured marginal to a measured separable state. Set
+\[
+ K=\max\big(\{1\}\cup\{u_i/v_i:v_i>0\}\big).
+\]
+This constant depends only on the list and the chosen measurements. Every entangled marginal has $v_i>0$. Section~\ref{sec:products} explains why the comparison survives collective use of the list.
+
+\begin{mainthm}[One-sided exclusion]\label{thmc}
+For a fixed finite list and $K$ as above, ordinary reversible generation of $\Psi_D$ fails whenever $D\ge3$ and $K b_D<c_0$.
+\end{mainthm}
+
+Let $\mathcal R_{\cL}(D)$ be the supremum of $\liminf_{n\to\infty}m(n)/n$ over sequences of counts $\ac(n)$ and output sizes $m(n)$, all nonnegative integers, for which
+\begin{equation}\label{trip}
+    \Psi_D^{\otimes n}\longrightarrow G(\ac(n))\longrightarrow\Psi_D^{\otimes m(n)}
+\end{equation}
+has vanishing whole-output error on each leg and $o(n)$ total quantum communication. The second protocol starts on the ideal product. Contractivity bounds the composed error by the sum of the two errors. There is no rate restriction on the intermediate counts.
+
+\begin{mainthm}[Round-trip loss]\label{thmd}
+For all $D\ge3$ and $K$ as above,
+\[
+ \mathcal R_{\cL}(D)\le \frac{s_D+b_D}{s_D+c_0/K}.
+\]
+If the list contains Bell links $AC$ and $BC$, then for $D=2^\ell$ with integer $\ell\ge2$,
+\[
+ \frac{c_0/K-b_D}{s_D+c_0/K}\le 1-\mathcal R_{\cL}(D)\le\frac1\ell .
+\]
+The left bound is asymptotic to $c_0/(2K\ell)$, so the loss has order $1/\ell$.
+\end{mainthm}
+
+In Theorems~\ref{thmc} and~\ref{thmd} one may replace $b_D$ by the smaller $\log(1+2/D)$ throughout, by Proposition~\ref{sep}.
+
+Allowing loans changes the argument. Section~\ref{sec:signed} shows that, for any fixed list, only finitely many $D$ admit a two-sided exchange for $\Psi_D$. Table~\ref{symbols} collects the notation for both families.
+
+\begin{table}[ht]
+\caption{Notation for overlap $0<d<1$ and dimension $D\ge3$.}\label{symbols}
+\centering\small
+\begin{tabular}{@{}p{.29\linewidth}p{.65\linewidth}@{}}
+\toprule
+Symbols & Meaning\\
+\midrule
+$\cL,k,G(\ac),\net$ & List, length, product with counts $\ac$, net rate in~\eqref{twolegs}\\
+$X_d,\rho_d,\lambda_\pm$ & Qubit target, its $AB$ marginal and Bell probabilities\\
+$Z,L,t,f_L$ & Entropy at $C$, total dimension excluding $Y$, distance, bound\\
+$Y,\Delta_Y,\cut,\cf$ & Spectator, increment, marginal divergence and sum with $Z$\\
+$p,\gamma_p,\cB_p,W_p,F_p$ & Schatten exponent, cost, ball, divergence and sum with $Z$\\
+$r,\tau_\pm,y_\pm,H$ & Amplitude ratio, comparison eigenvalues, weights, dual matrix\\
+$M_N,A_d,E_p,\Tests$ & Box average, exact curve, additive test and class of tests\\
+\midrule
+$\Psi_D,\alpha_D,P_D,s_D$ & Purification, marginal, support projector and cut entropy\\
+$\Gamma,\sigma_+,\sigma_0,R_D$ & Partial transpose, two separable states and a witness\\
+$U,V,u_i,v_i,K$ & Two divergences, entry values and comparison constant\\
+$b_D,c_0,\mathcal R_{\cL}(D)$ & Upper and lower bounds per copy and recovery rate\\
+$h_D,n_D,\mathcal I$ & Half the dimension, crossing count and announced subset\\
+$\beta,\nu,N_\theta$ & Separable base norm, transposed trace norm and interpolation\\
+$W^{(\theta)},F^{(\theta)},a_\theta,\ell_\theta$ & Divergence, sum with $Z$, upper and lower bounds\\
+\bottomrule
+\end{tabular}
+\end{table}

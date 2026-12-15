@@ -1,0 +1,7 @@
+'Mregs.output_bound' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Mregs.bundle_limit' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Mregs.combined_limit' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Mregs.arrow_limit' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Mregs.balance' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Mregs.count' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Mregs.closure_arrow' depends on axioms: [propext, Classical.choice, Quot.sound]

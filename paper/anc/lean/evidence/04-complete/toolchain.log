@@ -1,0 +1,11 @@
+Lean (version 4.35.0, x86_64-unknown-linux-gnu, commit eb6cafb7290e8bd5f2937522d8d804f58f02bafc, Release)
+Lake version 5.0.0-src+eb6cafb (Lean version 4.35.0)
+56a005855ea17e0b0958f73ec801ae140b0a1679
+LEAN_NUM_THREADS=1
+  moreLeanArgs := #["-j1", "-M6144"]
+e318903862396f96de3df57264e0158682b952fd3fb53ac23d876413e7b30f71  /opt/mregs-lean-2026-12-14/.lake/bin/bwrap
+8ba83c98f76562d03b8dbc33f1057151ba6cbb121679dde76b2260ccc90495e1  /home/lean/.elan/toolchains/leanprover--lean4---v4.35.0/bin/lake
+bf8d54e4714cc4b03d3f6bb34c83b7202b87e49c8bfcbff6895c085bb90ceb38  /home/lean/.elan/toolchains/leanprover--lean4---v4.35.0/bin/lean
+f6a6483d518a11b323c28b9bac176d2220df0e9fc3230833815db9586669c074  /home/lean/.elan/toolchains/leanprover--lean4---v4.35.0/bin/leanexport
+12c38901cdbfab178f1bf6145dd30012e9a3b2c11ca695292a5884fa3cbaddb6  /home/lean/.elan/toolchains/leanprover--lean4---v4.35.0/bin/leanchecker
+cbf13950fc4a48f635a0beceeb5ed32dd82568b870cfd081b6391c1f2cf02ba5  /home/lean/.elan/toolchains/leanprover--lean4---v4.35.0/bin/nanoda_bin

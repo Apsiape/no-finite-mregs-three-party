@@ -1,0 +1,75 @@
+\section{Comparison by Schatten norms}\label{sec:cost}
+
+Fix $1<p<2$. Write $\ket M=\sum_{ij}M_{ij}\ket i_A\ket j_B$ for the vector of a possibly rectangular matrix. The cost of this unnormalized vector will be the square of its Schatten norm $\|M\|_p=(\tr|M|^p)^{1/p}$. Define
+\begin{equation}\label{cost}
+ \cost(T)=\inf_{T=\sum_j\proj{M_j}}\sum_j\|M_j\|_p^2,\qquad
+ \cB_p=\{T\ge0:\cost(T)\le1\}.
+\end{equation}
+Only finite decompositions are needed. Use $W_p,F_p$ for $\cut,\cf$ in~\eqref{generic} with this set.
+
+On states, $\cost$ is a transform of the R\'enyi entanglement of formation $E^F_q$ of \mbox{Seshadreesan}, Berta and Wilde~\cite[Definition~11 and Proposition~12, Eqs.~(4.37)--(4.38)]{sbw}. In bits, for $q=p/2$,
+\[
+ \log\cost(\rho)=\frac{1-q}{q}\,E^F_q(\rho).
+\]
+Indeed, writing $M_j=\sqrt{w_j}N_j$ with $\|N_j\|_2=1$ gives $\|M_j\|_p^2=w_j(\tr[(N_jN_j^*)^q])^{1/q}$, the summand inside their logarithm. The minimization of relative entropy over $\cB_p$ in~\eqref{generic} is a separate step.
+
+\begin{lem}\label{ballp}
+The set $\cB_p$ satisfies the requirements of Section~\ref{sec:comparison}. In particular, for positive $T,T'$ and a local instrument on either side,
+\begin{equation}\label{submult}
+ \cost(T\otimes T')\le\cost(T)\cost(T'),\qquad
+ \sum_j\cost(\Lambda_jT)\le\cost(T).
+\end{equation}
+\end{lem}
+\begin{proof}
+The ball is the convex hull of zero and the operators $\proj M/\|M\|_p^2$ with $\|M\|_2=1$. Indeed the costs in a decomposition are the convex weights, with unused weight assigned to zero. Conversely each such mixture gives a decomposition of cost at most one. If $\cost(T)\le1$, then $T/(1+\delta)$ belongs to the hull for every $\delta>0$. Compactness of the hull gives membership at $\delta=0$. Scaling and concatenating decompositions show that $\cost$ is homogeneous and subadditive. Since $\|M\|_p\ge\|M\|_2$, we have $\cost(T)\ge\tr T$, with equality on separable operators by product decompositions. Multiplicativity of Schatten norms on tensor products gives the submultiplicativity in~\eqref{submult}.
+
+For the instrument inequality put $q=p/2<1$. For positive matrices $Q_j$,
+\[
+ \sum_j(\tr Q_j^q)^{1/q}\le
+ \left(\tr\left(\sum_j Q_j\right)^q\right)^{1/q}.
+\]
+In an eigenbasis of the sum, replacing each $Q_j$ by its diagonal cannot decrease the left side by scalar concavity applied to its spectral decomposition. For nonnegative diagonal vectors $z_j$ normalize the nonzero ones by their $\ell_q$ sizes $b_j'$. Concavity of $x^q$ applied coordinatewise to the average of $z_j/b_j'$ with weights $b_j'/\sum_l b_l'$ gives $\|\sum_j z_j\|_{\ell_q}\ge\sum_j b_j'$.
+
+For Kraus operators $T_j^{\rm loc}$ at $A$ take $Q_j=M^*(T_j^{\rm loc})^* T_j^{\rm loc}M$. Their sum is $M^*M$, hence $\sum_j\|T_j^{\rm loc} M\|_p^2\le\|M\|_p^2$. At $B$ transpose $M$ and apply the same proof. Sum over a decomposition, group outcomes by subadditivity and take the infimum. Thus $\omega_j=\cost(\Lambda_jT)$ works in~\eqref{flag}, including under local partial traces.
+\end{proof}
+
+\subsection{Matching two scalar bounds}
+
+The $AB$ marginal of $X_d$ is $\rho_d=\sum_\pm\lambda_\pm\proj{\Phi_\pm}$. We seek a comparison operator diagonal in the same basis and weights that prove its optimality. There is a unique $r\in(0,1)$ with
+\begin{equation}\label{stationary}
+ d=d_p(r),\qquad d_p(s)=\frac{s+s^{p-1}}{1+s^p}.
+\end{equation}
+Indeed $(u+v)/(1+uv)$ increases strictly in either variable on the open unit square. Use $u=s,v=s^{p-1}$ and the endpoint values zero and one.
+
+\begin{lem}[Two Bell directions]\label{scalar}
+Put
+\begin{equation}\label{weights}
+ \tau_\pm=\frac{(1\pm r)^2}{2(1+r^p)^{2/p}},\qquad
+ c_p=(1+r^p)^{2/p-1},\qquad y_\pm=c_p\frac{1\pm r^{p-1}}{1\pm r}.
+\end{equation}
+Then $\tau_\pm y_\pm=\lambda_\pm$ and $\sum_\pm\tau_\pm\proj{\Phi_\pm}\in\cB_p$. The matrix $H$ with eigenvalues $y_\pm$ in the directions $(1,\pm1)^{\mathsf T}/\sqrt2$ satisfies
+\begin{equation}\label{H}
+ H=\begin{pmatrix}a&b\\b&a\end{pmatrix},\qquad
+ a=c_p\frac{1-r^p}{1-r^2},\quad b=c_p\frac{r^{p-1}-r}{1-r^2},
+ \qquad z^*Hz\le\|z\|_{\ell_p}^2\quad(z\in\mathbb C^2).
+\end{equation}
+\end{lem}
+\begin{proof}
+The product identity follows from~\eqref{stationary}. Average the outer products of
+\[
+ \frac{\ket{00}+r\ket{11}}{(1+r^p)^{1/p}},\qquad
+ \frac{r\ket{00}+\ket{11}}{(1+r^p)^{1/p}} .
+\]
+Each has cost one. The average has eigenvalues $\tau_\pm$ on the two Bell directions and vanishes on their complement.
+
+The entries in~\eqref{H} are the half-sum and half-difference of the eigenvalues. Since $a>b>0$, replacing the coordinates by their absolute values can only increase the quadratic form. Order them and use homogeneity to reduce the desired bound to
+\[
+ \mathcal Q_p(s):=\frac{a(1+s^2)+2bs}{(1+s^p)^{2/p}}\le1,\qquad 0\le s\le1.
+\]
+On $(0,1)$ the derivative has the sign of $b(1-s^p)-a(s^{p-1}-s)$. The ratio
+\[
+ \frac{s^{p-1}-s}{1-s^p}=
+ \frac{\sinh((2-p)u/2)}{\sinh(pu/2)},\qquad s=e^{-u},
+\]
+increases strictly with $s$. Indeed its logarithmic derivative in $u$ is negative because $v\coth v$ increases for $v>0$, by $\sinh(2v)>2v$. The ratio is $b/a$ at $s=r$. Thus $\mathcal Q_p$ has its maximum there. The identity $H(1,r)^{\mathsf T}=c_p(1,r^{p-1})^{\mathsf T}$ gives $\mathcal Q_p(r)=1$.
+\end{proof}

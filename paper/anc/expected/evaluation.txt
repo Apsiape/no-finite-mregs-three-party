@@ -1,0 +1,4 @@
+Reversed off-diagonal sign rejected.
+Both Bell signs, stationary identities and all four Gram entries passed.
+p=3/2, d=2/3: 2^(3(A-1)) = 2187/3125.
+All eight swapped amplitudes matched. At p=3/2 the Bell sum is 7/3.

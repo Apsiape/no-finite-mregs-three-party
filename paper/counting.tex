@@ -1,0 +1,91 @@
+\section{Independent curves and the finite-list bound}\label{sec:count}
+
+\begin{lem}[Integral bounds]\label{integral}
+Set $\xi=d^{1/(p-1)}$ and $I_p=(p-1)d\xi/p$. Then $A_d(p)<1$ and
+\begin{equation}\label{sandwich}
+ I_p-\frac{\xi^2}{2(1-\xi^2)}
+ \le\frac{\ln2}{2}(1-A_d(p))\le\frac{I_p}{1-\xi^2}.
+\end{equation}
+In particular, for each fixed $0<d<1$ as $p\downarrow1$,
+\begin{equation}\label{deficit}
+ 1-A_d(p)\sim\frac{2(p-1)}{p\ln2}\,d^{\,p/(p-1)} .
+\end{equation}
+\end{lem}
+\begin{proof}
+Replace $r$ by a free variable $s$ on the last line of~\eqref{profile}. The expression starts at one and has derivative $2(d_p(s)-d)/((1-s^2)\ln2)$. Its minimum occurs at $r$. Therefore
+\[
+ \frac{\ln2}{2}(1-A_d(p))
+ =\max_{0\le v<1}\int_0^v\frac{d-d_p(s)}{1-s^2}\,\dif s>0.
+\]
+The integrand is positive up to $r$. Since
+\[
+ 0\le d_p(s)-s^{p-1}=\frac{s(1-s^{2p-2})}{1+s^p}\le s,
+\]
+we have $r\le\xi$ and $\int_0^\xi(d-s^{p-1})\,\dif s=I_p$. For the upper bound integrate to $r$, replace the numerator by $d-s^{p-1}$, and bound the reciprocal denominator by $(1-\xi^2)^{-1}$. For the lower bound evaluate at $v=\xi$. The nonnegative term $d-s^{p-1}$ contributes at least $I_p$, and the negative term costs at most $\int_0^\xi s\,\dif s/(1-\xi^2)$. This proves~\eqref{sandwich}. Since $\xi/(p-1)\to0$, the subtracted error is $o(I_p)$.
+\end{proof}
+
+\begin{cor}\label{indepX}
+The $A_d$ are linearly independent, as are the deficits $1-A_d$.
+\end{cor}
+\begin{proof}
+Suppose $\sum_j a_j' A_{d_j}=0$ for finitely many distinct overlaps. Letting $p\downarrow1$ gives $\sum_j a_j'=0$, so the same relation holds for the deficits. In any nonzero relation among deficits divide by the deficit of the largest overlap with nonzero coefficient. By~\eqref{deficit} every smaller one gives a ratio tending to zero. The remaining coefficient must vanish.
+\end{proof}
+
+\subsection{Averaging over the proposed list}
+
+Adding $X_d$ has the same cost for every spectator. For a generator the cost may depend on which other generators are present. Average over a box of multiplicities. Adding a fixed product changes the box only near its boundary. This is the finite counterpart of averaging translated differences in Badora, Ger and P\'ales~\cite[proof of Theorem~5, p.~329]{bgp}.
+
+\begin{lem}[Finite boxes]\label{boxes}
+Fix $p$ and a list of length $k$. For $N\ge1$ put
+\[
+ M_N(\psi)=\frac1{N^k}\sum_{\ac\in\{0,\ldots,N-1\}^k}
+     \Delta_{G(\ac)}F_p(\psi),\qquad
+ \mathbf v_N=(M_N(g_i))_{i=1}^k .
+\]
+There is a single subsequence $N_j$ such that for every fixed count vector $\bc$,
+\[
+ \lim_{j\to\infty}\mathbf v_{N_j}=\mathbf v(p),\qquad
+ \lim_{j\to\infty} M_{N_j}(G(\bc))=\bc\cdot\mathbf v(p).
+\]
+\end{lem}
+\begin{proof}
+By~\eqref{inc} each generator increment lies in $[0,C_p]$, where \mbox{$C_p=\max(\{0\}\cup\{F_p(g_i)\}_i)$}. Choose a convergent subsequence of $\mathbf v_N$ before fixing $\bc$. One unit shift of a box average cancels all but two faces. Translating by $\mathbf h\ge0$ therefore costs at most $2C_p\|\mathbf h\|_1/N$ for any single-generator increment.
+
+Add the $s=\|\bc\|_1$ generators in any order. In the telescoping sum the $a$th increment sees a translation by the $a-1$ preceding copies. Thus
+\[
+ |M_N(G(\bc))-\bc\cdot\mathbf v_N|
+ \le \frac{2C_p}{N}\sum_{a=1}^s(a-1)=\frac{C_p s(s-1)}N
+ \xrightarrow[N\to\infty]{\bc\ {\rm fixed}}0 .
+\]
+The estimate holds for every $\bc$ on the chosen subsequence.
+\end{proof}
+
+\begin{proof}[Proof of Theorem~\ref{thma}]\label{proofA}
+Choose one exchange for each generated target independently of $p$. Now fix $p$ and use the same subsequence for all targets. Proposition~\ref{exact} gives, for every $N,n,\bc$,
+\[
+ M_N(X_d^{\otimes n}\otimes G(\bc))=nA_d(p)+M_N(G(\bc)).
+\]
+Let $L_n$ be the total output dimension on the forward leg, $\eps_n$ its squared infidelity and $q_n$ its qubit budget. Put $\mathcal E_n=2f_{L_n}(\sqrt{\eps_n})+q_n$ and use primes for the reverse leg. Lemma~\ref{output} holds for each spectator in the box with this same penalty. Averaging and taking the box limit at fixed protocol blocks gives
+\begin{align*}
+ (\ac_n-\bc_n)\cdot\mathbf v(p)
+ &=\lim_{j\to\infty}\big[M_{N_j}(G(\ac_n))-M_{N_j}(G(\bc_n))\big]
+ \le nA_d(p)+\mathcal E_n,\\
+ (\ac'_m-\bc'_m)\cdot\mathbf v(p)
+ &=\lim_{j\to\infty}\big[M_{N_j}(G(\ac'_m))-M_{N_j}(G(\bc'_m))\big]
+ \ge mA_d(p)-\mathcal E'_m .
+\end{align*}
+The gross counts are at most linear and every generator has fixed dimensions. Hence $\log L_n=O(n)$ and $\log L'_m=O(m)$, so $\mathcal E_n/n$ and $\mathcal E'_m/m$ vanish. Only now take the two protocol limits,
+\[
+ \lim_{n\to\infty}\frac{\ac_n-\bc_n}{n}\cdot\mathbf v(p)
+ \le A_d(p)\le
+ \lim_{m\to\infty}\frac{\ac'_m-\bc'_m}{m}\cdot\mathbf v(p).
+\]
+Both extremes agree by~\eqref{twolegs}. Thus
+\begin{equation}\label{balanceX}
+ A_d(p)=\net\cdot\mathbf v(p).
+\end{equation}
+For $k+1$ distinct generated overlaps the net vectors in $\mathbb R^k$ would satisfy a nontrivial linear relation. Its coefficients are independent of $p$, so~\eqref{balanceX} transfers it to the curves for every $p$, contradicting Corollary~\ref{indepX}.
+\end{proof}
+
+\paragraph{Size of a repertoire.}\label{continuum}
+With fixed finite support per target, the minimum cardinality is the continuum. An infinite repertoire has as many finite subsets as elements. Each finite subset covers only finitely many overlaps. Covering $(0,1)$ therefore requires at least continuum cardinality, attained by taking all pure three-qubit states.

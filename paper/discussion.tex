@@ -1,0 +1,14 @@
+\section{Discussion}\label{sec:discuss}
+
+The two records in~\eqref{stateX} can be chosen arbitrarily close to one another. The curves remain linearly independent on restricting $d$ to any open subinterval of $(0,1)$. The obstruction is to recovering the same first-order resources. Preparation alone is possible from GHZ by making Bell links and teleporting.
+
+If the active types may vary with the block, a countable dense set of three-qubit states suffices. For each $n$ choose a member within trace distance $n^{-2}$ of the target. The identity channel in either direction incurs error at most $n\cdot n^{-2}$ on the tensor power, by telescoping. With fixed types the minimum is the continuum (Section~\ref{sec:count}). How many fixed types suffice to keep the round-trip loss below a given tolerance for all three-qubit targets? How fast does this number grow as the tolerance decreases?
+
+For the antisymmetric family it remains to determine the leading loss constant in Theorem~\ref{thmd}, to find an explicit threshold for Corollary~\ref{large} and to decide whether the evaluations $e_{\Psi_D}$ are independent without the spacing condition. The formulas for $X_d$ also raise a question about other states. For which marginals is the increment in~\eqref{exactW} independent of the spectator? Such marginals give exact values without evaluating the limit~\eqref{measure}.
+
+\section*{How this work was done}\phantomsection\label{method}
+\addcontentsline{toc}{section}{How this work was done}
+
+The language models named on the first page assisted with the mathematical arguments and their exposition. The calculation starts with two amplitude vectors related by a swap. Their cross entropy gives the stationary equation for the amplitude ratio. A quadratic form with an entrywise nonnegative square root then extends the scalar bound to matrix blocks. Integrating the derivative of the cross entropy separates curves whose values agree to many decimal places. Finite averages convert the resulting identities into constraints on reversible rates. For antisymmetric states the two calculations use swaps on replicas and partial transposition. Exact polynomial identities, rational enclosures and enumeration of measurement outcomes test finite instances of these arguments.
+
+Theorem~\ref{thma}, Corollary~\ref{noregs} and Theorem~\ref{thmb} are formalized in Lean~4 with Mathlib. The proofs use only the standard axioms and are replayed by two independent kernels. Appendix~\ref{app:lean-proof} gives the scope, and the project is in the \hyperref[archive]{archive}.

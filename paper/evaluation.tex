@@ -1,0 +1,49 @@
+\section{Exact evaluation with an arbitrary spectator}\label{sec:eval}
+
+The upper bound on $W_p(\rho_d)$ follows by inserting the comparison operator of Lemma~\ref{scalar}. For the matching lower bound we must allow a comparison operator that correlates $AB$ with an arbitrary second pair of systems $A'B'$.
+
+\begin{lem}[Weighted compression]\label{compression}
+For $T\ge0$ across $AA':BB'$ put $T_\pm=\bra{\Phi_\pm}T\ket{\Phi_\pm}$ on $A'B'$. Then
+\begin{equation}\label{compress}
+ \cost(y_+T_++y_-T_-)\le\cost(T).
+\end{equation}
+\end{lem}
+\begin{proof}
+For one vector in a decomposition of $T$, index its four matrix blocks $M_{ij}$ by the qubits at $A$ and $B$. The two compressions give coefficient matrices $(M_{00}\pm M_{11})/\sqrt2$. Write $R=H^{1/2}$ and $M_j^\sharp=\sum_{i=0}^1 R_{ji}M_{ii}$ for $j=0,1$. Then
+\[
+ \sum_{j=0}^1\proj{M_j^\sharp}=
+ \sum_{i,l=0}^1 H_{il}\ket{M_{ii}}\bra{M_{ll}}
+ =\sum_\pm \frac{y_\pm}{2}\proj{M_{00}\pm M_{11}}.
+\]
+The diagonal entries of $R$ are $(\sqrt{y_+}+\sqrt{y_-})/2$ and its off-diagonal entries are $(\sqrt{y_+}-\sqrt{y_-})/2$. All are nonnegative. Hence for $z_i=\|M_{ii}\|_p$ the triangle inequality and~\eqref{H} imply
+\begin{align*}
+ \sum_j\|M_j^\sharp\|_p^2
+ &\le\|Rz\|_2^2=z^*Hz\le(z_0^p+z_1^p)^{2/p}\\
+ &=\|\operatorname{diag}(M_{00},M_{11})\|_p^2\le\|M\|_p^2 .
+\end{align*}
+The block diagonal is the average of $M$ and the result of flipping the signs of its second block row and second block column simultaneously. These are unitary operations on the two sides even for rectangular matrices. Sum over the decomposition and take the infimum.
+\end{proof}
+
+\begin{prop}[Exact increment]\label{exact}
+For every bipartite state $\sigma$ and every pure triple $Y$,
+\begin{align}
+ W_p(\rho_d\otimes\sigma)&=W_p(\sigma)+\sum_\pm\lambda_\pm\log y_\pm,\label{exactW}\\
+ \Delta_Y F_p(X_d)&=A_d(p):=-\sum_\pm\lambda_\pm\log\tau_\pm \notag\\
+ &=1+\frac2p\log(1+r^p)-(1+d)\log(1+r)-(1-d)\log(1-r).\label{profile}
+\end{align}
+\end{prop}
+\begin{proof}
+Tensoring the comparison operator of Lemma~\ref{scalar} with a candidate for $\sigma$ gives the upper bound in~\eqref{exactW}, since $\lambda_\pm/\tau_\pm=y_\pm$. For the lower bound take any feasible $T$. Measure $AB$ in the two Bell directions and their orthogonal complement, retaining $A'B'$. This joint measurement is used only for data processing. The complement has zero input probability. For finite input divergence each $T_\pm$ supports $\sigma$, so
+\begin{align*}
+ \D{\rho_d\otimes\sigma}{T}
+ &\ge\sum_\pm\lambda_\pm[\log\lambda_\pm+\D{\sigma}{T_\pm}]\\
+ &=\sum_\pm\lambda_\pm\log y_\pm
+   +\sum_\pm\lambda_\pm\D{\sigma}{y_\pm T_\pm/\lambda_\pm}\\
+ &\ge\sum_\pm\lambda_\pm\log y_\pm+\D{\sigma}{y_+T_++y_-T_-}\\
+ &\ge\sum_\pm\lambda_\pm\log y_\pm+W_p(\sigma).
+\end{align*}
+The last two steps use convexity in the positive second argument and Lemma~\ref{compression}. Adding $Z(X_d)=h_2(\lambda_+)$ proves~\eqref{profile}.
+\end{proof}
+
+For example, $p=3/2$ and $r=1/4$ give $d=2/3$ and
+$A_{2/3}(3/2)=1+\frac13\log(3^7/5^5)$. The same value is added to $F_p$ whether $X_{2/3}$ is alone or accompanied by an arbitrarily large state.

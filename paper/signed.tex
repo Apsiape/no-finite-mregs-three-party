@@ -1,0 +1,110 @@
+\section{Two-sided exchanges in growing dimensions}\label{sec:signed}
+
+For ordinary generation the rates are nonnegative, so a factor $K$ suffices in~\eqref{sum}. With loans a generator must cancel at its full value. We will find an additive test that detects one chosen dimension much more strongly than the others. The key is to average over many more copies of one spectator in~\eqref{measure}.
+
+\clearpage
+\subsection{Varying the scale of the comparison}
+
+Let $\cS$ be the cone of unnormalized separable positive operators. On Hermitian operators $J$ define the separable base norm and the partial transpose trace norm by
+\[
+ \beta(J)=\inf_{J=J_+-J_-,\ J_\pm\in\cS}\tr(J_++J_-),
+ \qquad \nu(J)=\Trnorm{J^\Gamma}.
+\]
+Product projectors span the Hermitians, so $\beta$ is finite. Partial transpose preserves $\cS$, whence $\beta\ge\nu$. For $0<\theta<1$ set
+\begin{equation}\label{norm}
+ N_\theta(J)=\inf_{J=\sum_l J_l}\sum_l\beta(J_l)^{1-\theta}\nu(J_l)^\theta
+\end{equation}
+over finite Hermitian decompositions. Then $\nu\le N_\theta\le\beta$. Homogeneity and concatenation give a norm coinciding with trace on $\cS$. Write $W^{(\theta)}$ and $F^{(\theta)}$ for~\eqref{generic} with comparison set $\{T\ge0:N_\theta(T)\le1\}$.
+
+\begin{lem}\label{theta}
+The set satisfies Section~\ref{sec:comparison}. Thus
+$F^{(\theta)}(\psi\otimes Y)\ge F^{(\theta)}(\psi)+Z(Y)$.
+\end{lem}
+\begin{proof}
+Expanding products of separable differences gives submultiplicativity of $\beta$. Since $\nu$ is multiplicative, tensoring decompositions gives submultiplicativity of $N_\theta$. Also $\nu(T)\ge\tr T$ for positive $T$.
+
+For a local instrument, $\sum_j\beta(\Lambda_j J)\le\beta(J)$ by applying the branches to a separable difference and summing traces. Likewise $\sum_j\nu(\Lambda_j J)\le\nu(J)$ by conjugating the Kraus operators on $B$ and contracting the trace norm of a Hermitian input under the flagged channel. Applying H\"older to each piece separately gives
+\begin{align*}
+ \sum_j N_\theta(\Lambda_j J)
+ &\le\sum_l\sum_j\beta(\Lambda_j J_l)^{1-\theta}\nu(\Lambda_j J_l)^\theta\\
+ &\le\sum_l\Big(\sum_j\beta(\Lambda_j J_l)\Big)^{1-\theta}
+                  \Big(\sum_j\nu(\Lambda_j J_l)\Big)^\theta
+ \le\sum_l\beta(J_l)^{1-\theta}\nu(J_l)^\theta .
+\end{align*}
+Taking the infimum gives the instrument property with $\omega_j=N_\theta(\Lambda_jT)$. The stated inequality is~\eqref{inc} with the factors interchanged.
+\end{proof}
+
+\begin{lem}\label{scales}
+For $D\ge3$ and $n\ge1$,
+\begin{align}
+ W^{(\theta)}(\alpha_D)&\le a_\theta(D):=\min\{1,\log(1+2D^{-\theta})\},\label{smalltheta}\\
+ W^{(\theta)}(\alpha_D^{\otimes n})&\ge n\,\ell_\theta(D),\quad
+ \ell_\theta(D):=(1-\theta)c_0-\theta\log((D-1)/2).\label{bigtheta}
+\end{align}
+\end{lem}
+\begin{proof}
+By Lemma~\ref{sigmazero} write $\alpha_D=\sigma_0+\eta_D$ with $\eta_D=\sigma_0-\sigma_+$. Then $\beta(\eta_D)\le2$. Equation~\eqref{transpose} gives eigenvalues $-1/D$ once and $1/[D(D^2-1)]$ otherwise for $\eta_D^\Gamma$, so $\nu(\eta_D)=2/D$. Thus $N_\theta(\alpha_D)\le1+2D^{-\theta}$. Divide $\alpha_D$ by this bound for one candidate. The other is $\sigma_0$, which costs one bit.
+
+For $P_D^{\otimes n}$ and every Hermitian $J$,
+\[
+ |\tr P_D^{\otimes n}J|\le2^{-nc_0}\beta(J),\qquad
+ |\tr P_D^{\otimes n}J|\le ((D-1)/2)^n\nu(J).
+\]
+Use Proposition~\ref{sep} on both terms of a separable difference for the first, and $\|P_D^\Gamma\|_\infty=(D-1)/2$ for the second. Take their weighted geometric mean on each piece in~\eqref{norm} and sum. Taking the infimum gives $|\tr P_D^{\otimes n}J|\le2^{-n\ell_\theta(D)}N_\theta(J)$. The input passes the support test with certainty, giving~\eqref{bigtheta} by data processing.
+\end{proof}
+
+\clearpage
+\subsection{Independence at separated dimensions}
+
+\begin{prop}\label{independent}
+Let $4\le D_1<\cdots<D_l$ with $D_{j+1}\ge D_j^{256}$ for each $j<l$. The evaluations $e_{\Psi_{D_j}}$ are linearly independent on $\Tests$.
+\end{prop}
+\begin{proof}
+Suppose $\sum_j c_j E(\Psi_{D_j})=0$ for all $E\in\Tests$, with real coefficients not all zero. The cut entropy $Z$ belongs to $\Tests$ by entropy additivity and the argument of Section~\ref{sec:add} with $\cB$ the set of all positive operators of trace at most one. Choose $i$ maximizing $|c_i|64^{-i}$ and rescale so that $c_i=1$. Then
+\[
+ |c_j|\le64^{j-i},\qquad \sum_j c_j Z(\Psi_{D_j})=0 .
+\]
+Take $\theta=1/(16\log D_i)$. Since $c_0>1/5$, $\theta\le1/32$ and $\theta\log((D_i-1)/2)<1/16$, we have $\ell_\theta(D_i)>1/8$. For the other dimensions,
+\begin{equation}\label{row}
+ \sum_{j:c_j<0}|c_j|a_\theta(D_j)
+ \le \sum_{h=1}^\infty64^{-h}+
+ 3\sum_{h=1}^\infty64^{h}2^{-16h}
+ =\frac1{63}+\frac3{1023}<\frac18 .
+\end{equation}
+For $j<i$ use $a_\theta\le1$. For $j=i+h$ combine $\theta\log D_{i+h}\ge256^{h}/16\ge16h$ with the bound $\log(1+2x)\le3x$ for all $x\ge0$.
+
+We now transfer the many-copy lower bound to one additive test. In~\eqref{measure} use $\cf=F^{(\theta)}$ and $\Xi=\Psi_{D_i}$. For the extra spectator take $\Xi^{\otimes a}$ with $a$ uniform on $\{0,\ldots,m_N-1\}$, where
+\[
+ m_N=\left\lceil N^2\left(1+\sum_{j=1}^N\log L_j\right)\right\rceil
+\]
+and $L_j$ is the total dimension of $\zeta_j$. Each original spectator satisfies \mbox{$\log\dim Y\le N\sum_{j=1}^N\log L_j$}. The extra average telescopes,
+\begin{align*}
+ \frac1{m_N}\sum_{a=0}^{m_N-1}\Delta_{\Xi^{\otimes a}\otimes Y} F^{(\theta)}(\Xi)
+ &=\frac{F^{(\theta)}(\Xi^{\otimes m_N}\otimes Y)-F^{(\theta)}(Y)}{m_N}\\
+ &\ge Z(\Xi)+\ell_\theta(D_i)-\frac{\log\dim Y}{m_N}\\
+ &\ge Z(\Xi)+\ell_\theta(D_i)-1/N .
+\end{align*}
+Indeed Lemma~\ref{theta} retains $Z(Y)$ and~\eqref{bigtheta} bounds the divergence on the $m_N$ copies. The subtracted divergence on $Y$ is at most $\log\dim Y$. Averaging over the box and passing to the subsequence gives $E\in\Tests$ with
+\[
+ (E-Z)(\Xi)\ge \ell_\theta(D_i),\qquad
+ 0\le (E-Z)(\Psi_{D_j})\le a_\theta(D_j)
+\]
+by~\eqref{measure} and~\eqref{smalltheta}. Hence the relation must annihilate $E-Z$. Its value is strictly positive by~\eqref{row}, a contradiction.
+\end{proof}
+
+\begin{cor}[Two-sided exclusion]\label{large}
+For any fixed finite list, only finitely many integers $D\ge3$ admit an exchange~\eqref{twolegs} for $\Psi_D$.
+\end{cor}
+\begin{proof}
+If infinitely many dimensions worked for a list of length $k$, we could successively choose $k+1$ with the spacing of Proposition~\ref{independent}. Lemma~\ref{linear} puts all their evaluations in the span of the $k$ generator evaluations. This contradicts independence.
+\end{proof}
+
+\clearpage
+\begin{cor}[Catalysts and additional parties]\label{catalyst}
+The counting bound, the swap exclusion and the qualitative large-dimension exclusion of Corollary~\ref{large} persist with matched pure catalysts of log dimension $O(n)$ per leg. The impossibility of finite generation holds for every fixed number of parties at least three.
+\end{cor}
+\begin{proof}
+Return the same catalyst in tensor product on each leg, with vanishing joint error. Even if it varies with the block, additivity cancels its value in Lemma~\ref{linear}. Its log dimension keeps the error cost sublinear. Apply the balance to $E_p$ for $A_d(p)=\sum_i z_i E_p(g_i)$, and to $E_p$ and $E_p\circ\pi$ for Corollary~\ref{symmetry}. The asymptotic $\mathrm{LOCCc}$ convention of Bennett et al.~\cite[Eqs.~(18)--(20)]{bprst} uses one fixed pure catalyst per copy. Its two copy counts may differ by $o(n)$. Use the larger count on both sides. Discard unused inputs or prepare missing outputs by teleportation at cost $o(n)$. This covers their catalytic setting.
+
+Give extra laboratories pure product targets and group them with $C$. Each generator becomes a fixed triple, and the grouped laboratories can simulate the protocol.
+\end{proof}

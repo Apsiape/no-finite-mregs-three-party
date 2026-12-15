@@ -1,0 +1,79 @@
+\section{Loss on a round trip}\label{sec:rates}
+
+\subsection{Bounding the intermediate size}
+
+In~\eqref{trip} the intermediate counts are unrestricted. Trace out fully product entries at the first output and prepare them locally at the second input. This cannot increase either error. Let $\ell_{\rm tot}$ be the number of remaining factors. If there are any nonproduct entries in the list, put
+\[
+ \mu=\min_{i:\,g_i\ \mathrm{nonproduct}}\ \sum_{J=A,B,C} S((g_i)_J)>0 .
+\]
+The positivity follows from purity of each entry and finiteness of the list. The sum of the three cut entropies on the requested product is at least $\mu \ell_{\rm tot}$. Its log dimension is at most $\lambda_* \ell_{\rm tot}$ for a list-dependent constant $\lambda_*$. Thus, for forward squared fidelity $1-\eps_n\to1$, the cut bounds in Lemma~\ref{output} give
+\[
+      \mu \ell_{\rm tot}\le O(n)+3\lambda_*\sqrt{\eps_n}\,\ell_{\rm tot}+
+       3(1+\sqrt{\eps_n})h_2\left(\frac{\sqrt{\eps_n}}{1+\sqrt{\eps_n}}\right).
+\]
+This forces $\ell_{\rm tot}=O(n)$, also true when $\ell_{\rm tot}=0$ identically. On the reverse leg the same argument with the positive cut $s_D$ gives $m=O(n)$, since the input entropy is $O(\ell_{\rm tot})+o(n)$. Consequently all subsequent continuity errors are $o(n)$. This reasoning covers communication of $o(n)$ qubits in total.
+
+\subsection{Keeping the cut with coefficient one}
+
+\begin{proof}[Proof of Theorem~\ref{thmd}, upper bound on recovery]\label{proofD}
+Apply the reverse inequalities for $Z+U$ and $Z$ with weights $1/K$ and $1-1/K$. For $\psi_*=G(\ac(n))$, Lemma~\ref{collective} and the forward inequality for $Z+V$ give
+\begin{align}
+ m(s_D+c_0/K)
+ &\le Z(\psi_*)+U((\psi_*)_{AB})/K+o(n)\notag\\
+ &\le Z(\psi_*)+V((\psi_*)_{AB})+o(n)\le n(s_D+b_D)+o(n).\label{recover}
+\end{align}
+Division by $n(s_D+c_0/K)$ proves the bound. Scaling the whole sum $Z+V$ by $K$ would introduce a term $(K-1)s_D$ per input and lose the comparison.
+\end{proof}
+
+The cut alone always gives $m s_D\le Z(\psi_*)+o(n)\le n s_D+o(n)$. Thus recovery is at most one even when the displayed bound in Theorem~\ref{thmd} exceeds one. If every entry is a product state, the middle entropy vanishes and the recovery rate is zero. To see how close to one the rate can be for a list with Bell links, we now give a protocol.
+
+\clearpage
+\subsection{Splitting the pair label}
+
+For even $D$, $C$ can make the two labels independent while preserving their superposition. The following instrument gives two maximally entangled pairs of local dimension $D/2$ in every branch (Figure~\ref{figsplit}).
+
+\begin{figure}[ht]
+\centering
+\begin{tikzpicture}[x=1cm,y=1cm,font=\small]
+ \node at (1.55,2.52) {$C$ announces a split};
+ \fill[sea!10,rounded corners] (0,.6) rectangle (1.4,2.04);
+ \fill[rust!10,rounded corners] (1.7,.6) rectangle (3.1,2.04);
+ \foreach \x/\y/\t/\col in {.7/1.68/1/sea,.7/.96/3/sea,2.4/1.68/2/rust,2.4/.96/4/rust}{
+ \node[\col,circle,draw,fill=white,inner sep=2pt] at (\x,\y) {\t};}
+ \node at (1.55,.15) {Keep crossing pairs};
+ \draw[->,thick] (3.4,1.32)--(4.35,1.32);
+ \node at (6.65,2.52) {$A$ announces its side};
+ \node[align=center] at (6.65,1.32) {$a\in\{1,3\},\ b\in\{2,4\}$\\[4pt]
+ $(1,2),\ (1,4),\ {\color{rust}\underline{(3,2)}},\ (3,4)$};
+ \node at (6.65,.15) {$C$ corrects the sign of $(3,2)$};
+ \draw[->,thick] (8.95,1.32)--(9.9,1.32);
+ \node at (12.18,2.52) {Two independent labels};
+ \foreach \y/\l/\r/\col in {1.75/A/C_1/sea,.89/B/C_2/rust}{
+ \draw[\col,double,thick] (11.22,\y)--(13.14,\y);
+ \node[circle,draw=\col,fill=white,minimum size=.65cm,inner sep=1.5pt] at (11.22,\y) {$\l$};
+ \node[circle,draw=\col,fill=white,minimum size=.65cm,inner sep=1.5pt] at (13.14,\y) {$\r$};}
+ \node at (12.18,.15) {One Bell pair per link};
+\end{tikzpicture}
+\caption{One branch at $D=4$. After both announcements the labels form a Cartesian product in superposition. The underlined pair carries a minus sign before correction.}\label{figsplit}
+\end{figure}
+
+\begin{proof}[Proof of Theorem~\ref{thmd}, achievable rate]\label{recoverproof}
+Put $h_D=D/2$, $n_D=2\binom{D-2}{h_D-1}$. For each $h_D$-subset $\mathcal I$ of the $D$ labels, $C$ uses the diagonal Kraus operator
+\begin{equation}\label{rule}
+ \Pi_{\mathcal I}\ket{\{i,j\}}=
+ \frac{\mathbf 1\{|\mathcal I\cap\{i,j\}|=1\}}{\sqrt{n_D}}\,\ket{\{i,j\}} .
+\end{equation}
+Each pair crosses exactly $n_D$ subsets, since one chooses one of its two labels and $h_D-1$ others. Thus $\sum_{\mathcal I} \Pi_{\mathcal I}^*\Pi_{\mathcal I}=I$. Party $C$ announces $\mathcal I$.
+
+Party $A$ projects onto the two sides and announces its side $J\in\{\mathcal I,\mathcal I^c\}$. Party $B$ is on $J^c$. For each surviving unordered pair there is now a unique order $(a,b)\in J\times J^c$. Party $C$ maps its record to $\ket a_{C_1}\ket b_{C_2}$ with sign $+1$ for $a<b$ and $-1$ for $a>b$, cancelling the sign in~\eqref{state}. This is an isometry on the surviving subspace. The normalized state is
+\[
+ \left(\frac1{\sqrt{h_D}}\sum_{a\in J}\ket a_A\ket a_{C_1}\right)
+ \otimes
+ \left(\frac1{\sqrt{h_D}}\sum_{b\in J^c}\ket b_B\ket b_{C_2}\right).
+\]
+Relabel locally using the announcements. For $D=2^\ell$ each input gives $\ell-1$ Bell pairs on each of $AC,BC$. Conversely $C$ can prepare $\Psi_D$ locally and teleport the $A,B$ registers using $\ell$ pairs on each link. Pooling the pairs yields $\lfloor n(\ell-1)/\ell\rfloor$ outputs. Together with~\eqref{recover} this gives
+\[
+       \frac{c_0/K-b_D}{s_D+c_0/K}\le 1-\mathcal R_{\cL}(D)\le \frac1\ell .
+\]
+Since $s_D=2\ell-1+\log(1-1/D)$ and $b_D\to0$, the two sides have order $1/\ell$ for fixed $\cL$.
+\end{proof}

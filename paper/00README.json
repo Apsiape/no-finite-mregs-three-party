@@ -1,0 +1,820 @@
+{
+  "process": {
+    "compiler": "pdflatex"
+  },
+  "texlive_version": "2025",
+  "sources": [
+    {
+      "filename": "main.tex",
+      "usage": "toplevel"
+    },
+    {
+      "filename": "abstract.txt",
+      "usage": "ignore"
+    },
+    {
+      "filename": "SHA256SUMS",
+      "usage": "ignore"
+    },
+    {
+      "filename": "anc/README.md",
+      "usage": "ignore"
+    },
+    {
+      "filename": "anc/arithmetic.py",
+      "usage": "ignore"
+    },
+    {
+      "filename": "anc/evaluation.py",
+      "usage": "ignore"
+    },
+    {
+      "filename": "anc/expected/arithmetic.txt",
+      "usage": "ignore"
+    },
+    {
+      "filename": "anc/expected/evaluation.txt",
+      "usage": "ignore"
+    },
+    {
+      "filename": "anc/expected/independence.txt",
+      "usage": "ignore"
+    },
+    {
+      "filename": "anc/expected/matrices.txt",
+      "usage": "ignore"
+    },
+    {
+      "filename": "anc/expected/run.txt",
+      "usage": "ignore"
+    },
+    {
+      "filename": "anc/expected/verify.txt",
+      "usage": "ignore"
+    },
+    {
+      "filename": "anc/independence.py",
+      "usage": "ignore"
+    },
+    {
+      "filename": "anc/matrices.py",
+      "usage": "ignore"
+    },
+    {
+      "filename": "anc/protocol.py",
+      "usage": "ignore"
+    },
+    {
+      "filename": "anc/run.py",
+      "usage": "ignore"
+    },
+    {
+      "filename": "anc/verify.py",
+      "usage": "ignore"
+    },
+    {
+      "filename": "anc/lean/Audit.lean",
+      "usage": "ignore"
+    },
+    {
+      "filename": "anc/lean/Challenge.lean",
+      "usage": "ignore"
+    },
+    {
+      "filename": "anc/lean/Mregs/Accounting.lean",
+      "usage": "ignore"
+    },
+    {
+      "filename": "anc/lean/Mregs/Atoms.lean",
+      "usage": "ignore"
+    },
+    {
+      "filename": "anc/lean/Mregs/Bell.lean",
+      "usage": "ignore"
+    },
+    {
+      "filename": "anc/lean/Mregs/Boxes.lean",
+      "usage": "ignore"
+    },
+    {
+      "filename": "anc/lean/Mregs/Budget.lean",
+      "usage": "ignore"
+    },
+    {
+      "filename": "anc/lean/Mregs/Certificate.lean",
+      "usage": "ignore"
+    },
+    {
+      "filename": "anc/lean/Mregs/ChannelCount.lean",
+      "usage": "ignore"
+    },
+    {
+      "filename": "anc/lean/Mregs/Channels.lean",
+      "usage": "ignore"
+    },
+    {
+      "filename": "anc/lean/Mregs/Checks.lean",
+      "usage": "ignore"
+    },
+    {
+      "filename": "anc/lean/Mregs/Choi.lean",
+      "usage": "ignore"
+    },
+    {
+      "filename": "anc/lean/Mregs/Circuit.lean",
+      "usage": "ignore"
+    },
+    {
+      "filename": "anc/lean/Mregs/Coarse.lean",
+      "usage": "ignore"
+    },
+    {
+      "filename": "anc/lean/Mregs/Compression.lean",
+      "usage": "ignore"
+    },
+    {
+      "filename": "anc/lean/Mregs/Cost.lean",
+      "usage": "ignore"
+    },
+    {
+      "filename": "anc/lean/Mregs/Cut.lean",
+      "usage": "ignore"
+    },
+    {
+      "filename": "anc/lean/Mregs/Discard.lean",
+      "usage": "ignore"
+    },
+    {
+      "filename": "anc/lean/Mregs/Distance.lean",
+      "usage": "ignore"
+    },
+    {
+      "filename": "anc/lean/Mregs/Entropy.lean",
+      "usage": "ignore"
+    },
+    {
+      "filename": "anc/lean/Mregs/Exact.lean",
+      "usage": "ignore"
+    },
+    {
+      "filename": "anc/lean/Mregs/Exhaustion.lean",
+      "usage": "ignore"
+    },
+    {
+      "filename": "anc/lean/Mregs/Flags.lean",
+      "usage": "ignore"
+    },
+    {
+      "filename": "anc/lean/Mregs/Foundation.lean",
+      "usage": "ignore"
+    },
+    {
+      "filename": "anc/lean/Mregs/GHZ.lean",
+      "usage": "ignore"
+    },
+    {
+      "filename": "anc/lean/Mregs/Identity.lean",
+      "usage": "ignore"
+    },
+    {
+      "filename": "anc/lean/Mregs/Independence.lean",
+      "usage": "ignore"
+    },
+    {
+      "filename": "anc/lean/Mregs/Instrument.lean",
+      "usage": "ignore"
+    },
+    {
+      "filename": "anc/lean/Mregs/Integral.lean",
+      "usage": "ignore"
+    },
+    {
+      "filename": "anc/lean/Mregs/Jensen.lean",
+      "usage": "ignore"
+    },
+    {
+      "filename": "anc/lean/Mregs/Links.lean",
+      "usage": "ignore"
+    },
+    {
+      "filename": "anc/lean/Mregs/Local.lean",
+      "usage": "ignore"
+    },
+    {
+      "filename": "anc/lean/Mregs/LocalMap.lean",
+      "usage": "ignore"
+    },
+    {
+      "filename": "anc/lean/Mregs/MainResults.lean",
+      "usage": "ignore"
+    },
+    {
+      "filename": "anc/lean/Mregs/Measurement.lean",
+      "usage": "ignore"
+    },
+    {
+      "filename": "anc/lean/Mregs/Measures.lean",
+      "usage": "ignore"
+    },
+    {
+      "filename": "anc/lean/Mregs/Mixing.lean",
+      "usage": "ignore"
+    },
+    {
+      "filename": "anc/lean/Mregs/Modulus.lean",
+      "usage": "ignore"
+    },
+    {
+      "filename": "anc/lean/Mregs/Moves.lean",
+      "usage": "ignore"
+    },
+    {
+      "filename": "anc/lean/Mregs/Net.lean",
+      "usage": "ignore"
+    },
+    {
+      "filename": "anc/lean/Mregs/Network.lean",
+      "usage": "ignore"
+    },
+    {
+      "filename": "anc/lean/Mregs/Normalize.lean",
+      "usage": "ignore"
+    },
+    {
+      "filename": "anc/lean/Mregs/OutcomeLaw.lean",
+      "usage": "ignore"
+    },
+    {
+      "filename": "anc/lean/Mregs/Physical.lean",
+      "usage": "ignore"
+    },
+    {
+      "filename": "anc/lean/Mregs/Processing.lean",
+      "usage": "ignore"
+    },
+    {
+      "filename": "anc/lean/Mregs/Products.lean",
+      "usage": "ignore"
+    },
+    {
+      "filename": "anc/lean/Mregs/Profile.lean",
+      "usage": "ignore"
+    },
+    {
+      "filename": "anc/lean/Mregs/Quadratic.lean",
+      "usage": "ignore"
+    },
+    {
+      "filename": "anc/lean/Mregs/Ratios.lean",
+      "usage": "ignore"
+    },
+    {
+      "filename": "anc/lean/Mregs/Refine.lean",
+      "usage": "ignore"
+    },
+    {
+      "filename": "anc/lean/Mregs/Reindex.lean",
+      "usage": "ignore"
+    },
+    {
+      "filename": "anc/lean/Mregs/Repertoire.lean",
+      "usage": "ignore"
+    },
+    {
+      "filename": "anc/lean/Mregs/Schmidt.lean",
+      "usage": "ignore"
+    },
+    {
+      "filename": "anc/lean/Mregs/Size.lean",
+      "usage": "ignore"
+    },
+    {
+      "filename": "anc/lean/Mregs/State.lean",
+      "usage": "ignore"
+    },
+    {
+      "filename": "anc/lean/Mregs/SupportTests.lean",
+      "usage": "ignore"
+    },
+    {
+      "filename": "anc/lean/Mregs/Systems.lean",
+      "usage": "ignore"
+    },
+    {
+      "filename": "anc/lean/Mregs/Teleport.lean",
+      "usage": "ignore"
+    },
+    {
+      "filename": "anc/lean/Mregs/Tensor.lean",
+      "usage": "ignore"
+    },
+    {
+      "filename": "anc/lean/Mregs/Tests.lean",
+      "usage": "ignore"
+    },
+    {
+      "filename": "anc/lean/Mregs/TraceNorm.lean",
+      "usage": "ignore"
+    },
+    {
+      "filename": "anc/lean/Mregs/Transfer.lean",
+      "usage": "ignore"
+    },
+    {
+      "filename": "anc/lean/Mregs/Whole.lean",
+      "usage": "ignore"
+    },
+    {
+      "filename": "anc/lean/PROOF-CHOICES.md",
+      "usage": "ignore"
+    },
+    {
+      "filename": "anc/lean/README.md",
+      "usage": "ignore"
+    },
+    {
+      "filename": "anc/lean/RECEIPT.md",
+      "usage": "ignore"
+    },
+    {
+      "filename": "anc/lean/SHA256SUMS",
+      "usage": "ignore"
+    },
+    {
+      "filename": "anc/lean/STATEMENTS.md",
+      "usage": "ignore"
+    },
+    {
+      "filename": "anc/lean/Solution.lean",
+      "usage": "ignore"
+    },
+    {
+      "filename": "anc/lean/comparator.json",
+      "usage": "ignore"
+    },
+    {
+      "filename": "anc/lean/evidence/01-accounting/audit.log",
+      "usage": "ignore"
+    },
+    {
+      "filename": "anc/lean/evidence/01-accounting/axioms.log",
+      "usage": "ignore"
+    },
+    {
+      "filename": "anc/lean/evidence/01-accounting/build.log",
+      "usage": "ignore"
+    },
+    {
+      "filename": "anc/lean/evidence/01-accounting/challenge.log",
+      "usage": "ignore"
+    },
+    {
+      "filename": "anc/lean/evidence/01-accounting/comparator.log",
+      "usage": "ignore"
+    },
+    {
+      "filename": "anc/lean/evidence/01-accounting/generate.log",
+      "usage": "ignore"
+    },
+    {
+      "filename": "anc/lean/evidence/01-accounting/leanchecker.log",
+      "usage": "ignore"
+    },
+    {
+      "filename": "anc/lean/evidence/01-accounting/memory.log",
+      "usage": "ignore"
+    },
+    {
+      "filename": "anc/lean/evidence/01-accounting/nanoda.json",
+      "usage": "ignore"
+    },
+    {
+      "filename": "anc/lean/evidence/01-accounting/nanoda.log",
+      "usage": "ignore"
+    },
+    {
+      "filename": "anc/lean/evidence/01-accounting/reference.log",
+      "usage": "ignore"
+    },
+    {
+      "filename": "anc/lean/evidence/01-accounting/reference.sha256",
+      "usage": "ignore"
+    },
+    {
+      "filename": "anc/lean/evidence/01-accounting/stages.log",
+      "usage": "ignore"
+    },
+    {
+      "filename": "anc/lean/evidence/01-accounting/targets.txt",
+      "usage": "ignore"
+    },
+    {
+      "filename": "anc/lean/evidence/01-accounting/toolchain.log",
+      "usage": "ignore"
+    },
+    {
+      "filename": "anc/lean/evidence/01-accounting/unchanged.log",
+      "usage": "ignore"
+    },
+    {
+      "filename": "anc/lean/evidence/02-analysis/audit.log",
+      "usage": "ignore"
+    },
+    {
+      "filename": "anc/lean/evidence/02-analysis/axioms.log",
+      "usage": "ignore"
+    },
+    {
+      "filename": "anc/lean/evidence/02-analysis/build.log",
+      "usage": "ignore"
+    },
+    {
+      "filename": "anc/lean/evidence/02-analysis/challenge.log",
+      "usage": "ignore"
+    },
+    {
+      "filename": "anc/lean/evidence/02-analysis/comparator.log",
+      "usage": "ignore"
+    },
+    {
+      "filename": "anc/lean/evidence/02-analysis/generate.log",
+      "usage": "ignore"
+    },
+    {
+      "filename": "anc/lean/evidence/02-analysis/leanchecker.log",
+      "usage": "ignore"
+    },
+    {
+      "filename": "anc/lean/evidence/02-analysis/memory.log",
+      "usage": "ignore"
+    },
+    {
+      "filename": "anc/lean/evidence/02-analysis/nanoda.json",
+      "usage": "ignore"
+    },
+    {
+      "filename": "anc/lean/evidence/02-analysis/nanoda.log",
+      "usage": "ignore"
+    },
+    {
+      "filename": "anc/lean/evidence/02-analysis/reference.log",
+      "usage": "ignore"
+    },
+    {
+      "filename": "anc/lean/evidence/02-analysis/reference.sha256",
+      "usage": "ignore"
+    },
+    {
+      "filename": "anc/lean/evidence/02-analysis/stages.log",
+      "usage": "ignore"
+    },
+    {
+      "filename": "anc/lean/evidence/02-analysis/targets.txt",
+      "usage": "ignore"
+    },
+    {
+      "filename": "anc/lean/evidence/02-analysis/toolchain.log",
+      "usage": "ignore"
+    },
+    {
+      "filename": "anc/lean/evidence/02-analysis/unchanged.log",
+      "usage": "ignore"
+    },
+    {
+      "filename": "anc/lean/evidence/03-exact/audit.log",
+      "usage": "ignore"
+    },
+    {
+      "filename": "anc/lean/evidence/03-exact/axioms.log",
+      "usage": "ignore"
+    },
+    {
+      "filename": "anc/lean/evidence/03-exact/build.log",
+      "usage": "ignore"
+    },
+    {
+      "filename": "anc/lean/evidence/03-exact/challenge.log",
+      "usage": "ignore"
+    },
+    {
+      "filename": "anc/lean/evidence/03-exact/comparator.log",
+      "usage": "ignore"
+    },
+    {
+      "filename": "anc/lean/evidence/03-exact/generate.log",
+      "usage": "ignore"
+    },
+    {
+      "filename": "anc/lean/evidence/03-exact/leanchecker.log",
+      "usage": "ignore"
+    },
+    {
+      "filename": "anc/lean/evidence/03-exact/memory.log",
+      "usage": "ignore"
+    },
+    {
+      "filename": "anc/lean/evidence/03-exact/nanoda.json",
+      "usage": "ignore"
+    },
+    {
+      "filename": "anc/lean/evidence/03-exact/nanoda.log",
+      "usage": "ignore"
+    },
+    {
+      "filename": "anc/lean/evidence/03-exact/reference.log",
+      "usage": "ignore"
+    },
+    {
+      "filename": "anc/lean/evidence/03-exact/reference.sha256",
+      "usage": "ignore"
+    },
+    {
+      "filename": "anc/lean/evidence/03-exact/stages.log",
+      "usage": "ignore"
+    },
+    {
+      "filename": "anc/lean/evidence/03-exact/targets.txt",
+      "usage": "ignore"
+    },
+    {
+      "filename": "anc/lean/evidence/03-exact/toolchain.log",
+      "usage": "ignore"
+    },
+    {
+      "filename": "anc/lean/evidence/03-exact/unchanged.log",
+      "usage": "ignore"
+    },
+    {
+      "filename": "anc/lean/evidence/04-complete/appendix-layout.log",
+      "usage": "ignore"
+    },
+    {
+      "filename": "anc/lean/evidence/04-complete/audit.log",
+      "usage": "ignore"
+    },
+    {
+      "filename": "anc/lean/evidence/04-complete/axioms.log",
+      "usage": "ignore"
+    },
+    {
+      "filename": "anc/lean/evidence/04-complete/build.log",
+      "usage": "ignore"
+    },
+    {
+      "filename": "anc/lean/evidence/04-complete/challenge.log",
+      "usage": "ignore"
+    },
+    {
+      "filename": "anc/lean/evidence/04-complete/comparator.log",
+      "usage": "ignore"
+    },
+    {
+      "filename": "anc/lean/evidence/04-complete/generate.log",
+      "usage": "ignore"
+    },
+    {
+      "filename": "anc/lean/evidence/04-complete/leanchecker.log",
+      "usage": "ignore"
+    },
+    {
+      "filename": "anc/lean/evidence/04-complete/memory.log",
+      "usage": "ignore"
+    },
+    {
+      "filename": "anc/lean/evidence/04-complete/nanoda.json",
+      "usage": "ignore"
+    },
+    {
+      "filename": "anc/lean/evidence/04-complete/nanoda.log",
+      "usage": "ignore"
+    },
+    {
+      "filename": "anc/lean/evidence/04-complete/reference.log",
+      "usage": "ignore"
+    },
+    {
+      "filename": "anc/lean/evidence/04-complete/reference.sha256",
+      "usage": "ignore"
+    },
+    {
+      "filename": "anc/lean/evidence/04-complete/stages.log",
+      "usage": "ignore"
+    },
+    {
+      "filename": "anc/lean/evidence/04-complete/targets.txt",
+      "usage": "ignore"
+    },
+    {
+      "filename": "anc/lean/evidence/04-complete/toolchain.log",
+      "usage": "ignore"
+    },
+    {
+      "filename": "anc/lean/evidence/04-complete/unchanged.log",
+      "usage": "ignore"
+    },
+    {
+      "filename": "anc/lean/evidence/04a-local/audit.log",
+      "usage": "ignore"
+    },
+    {
+      "filename": "anc/lean/evidence/04a-local/axioms.log",
+      "usage": "ignore"
+    },
+    {
+      "filename": "anc/lean/evidence/04a-local/build.log",
+      "usage": "ignore"
+    },
+    {
+      "filename": "anc/lean/evidence/04a-local/challenge.log",
+      "usage": "ignore"
+    },
+    {
+      "filename": "anc/lean/evidence/04a-local/comparator.log",
+      "usage": "ignore"
+    },
+    {
+      "filename": "anc/lean/evidence/04a-local/generate.log",
+      "usage": "ignore"
+    },
+    {
+      "filename": "anc/lean/evidence/04a-local/leanchecker.log",
+      "usage": "ignore"
+    },
+    {
+      "filename": "anc/lean/evidence/04a-local/memory.log",
+      "usage": "ignore"
+    },
+    {
+      "filename": "anc/lean/evidence/04a-local/nanoda.json",
+      "usage": "ignore"
+    },
+    {
+      "filename": "anc/lean/evidence/04a-local/nanoda.log",
+      "usage": "ignore"
+    },
+    {
+      "filename": "anc/lean/evidence/04a-local/reference.log",
+      "usage": "ignore"
+    },
+    {
+      "filename": "anc/lean/evidence/04a-local/reference.sha256",
+      "usage": "ignore"
+    },
+    {
+      "filename": "anc/lean/evidence/04a-local/stages.log",
+      "usage": "ignore"
+    },
+    {
+      "filename": "anc/lean/evidence/04a-local/targets.txt",
+      "usage": "ignore"
+    },
+    {
+      "filename": "anc/lean/evidence/04a-local/toolchain.log",
+      "usage": "ignore"
+    },
+    {
+      "filename": "anc/lean/evidence/04a-local/unchanged.log",
+      "usage": "ignore"
+    },
+    {
+      "filename": "anc/lean/evidence/05-minted/appendix-layout.log",
+      "usage": "ignore"
+    },
+    {
+      "filename": "anc/lean/evidence/05-minted/audit.log",
+      "usage": "ignore"
+    },
+    {
+      "filename": "anc/lean/evidence/05-minted/axioms.log",
+      "usage": "ignore"
+    },
+    {
+      "filename": "anc/lean/evidence/05-minted/build.log",
+      "usage": "ignore"
+    },
+    {
+      "filename": "anc/lean/evidence/05-minted/challenge.log",
+      "usage": "ignore"
+    },
+    {
+      "filename": "anc/lean/evidence/05-minted/comparator.log",
+      "usage": "ignore"
+    },
+    {
+      "filename": "anc/lean/evidence/05-minted/generate.log",
+      "usage": "ignore"
+    },
+    {
+      "filename": "anc/lean/evidence/05-minted/leanchecker.log",
+      "usage": "ignore"
+    },
+    {
+      "filename": "anc/lean/evidence/05-minted/memory.log",
+      "usage": "ignore"
+    },
+    {
+      "filename": "anc/lean/evidence/05-minted/nanoda.json",
+      "usage": "ignore"
+    },
+    {
+      "filename": "anc/lean/evidence/05-minted/nanoda.log",
+      "usage": "ignore"
+    },
+    {
+      "filename": "anc/lean/evidence/05-minted/paper-source.log",
+      "usage": "ignore"
+    },
+    {
+      "filename": "anc/lean/evidence/05-minted/prior-evidence.sha256",
+      "usage": "ignore"
+    },
+    {
+      "filename": "anc/lean/evidence/05-minted/reference.log",
+      "usage": "ignore"
+    },
+    {
+      "filename": "anc/lean/evidence/05-minted/reference.sha256",
+      "usage": "ignore"
+    },
+    {
+      "filename": "anc/lean/evidence/05-minted/stages.log",
+      "usage": "ignore"
+    },
+    {
+      "filename": "anc/lean/evidence/05-minted/targets.txt",
+      "usage": "ignore"
+    },
+    {
+      "filename": "anc/lean/evidence/05-minted/toolchain.log",
+      "usage": "ignore"
+    },
+    {
+      "filename": "anc/lean/evidence/05-minted/unchanged.log",
+      "usage": "ignore"
+    },
+    {
+      "filename": "anc/lean/lake-manifest.json",
+      "usage": "ignore"
+    },
+    {
+      "filename": "anc/lean/lakefile.lean",
+      "usage": "ignore"
+    },
+    {
+      "filename": "anc/lean/lean-toolchain",
+      "usage": "ignore"
+    },
+    {
+      "filename": "anc/lean/scripts/accept.sh",
+      "usage": "ignore"
+    },
+    {
+      "filename": "anc/lean/scripts/audit.sh",
+      "usage": "ignore"
+    },
+    {
+      "filename": "anc/lean/scripts/check_axioms.py",
+      "usage": "ignore"
+    },
+    {
+      "filename": "anc/lean/scripts/compare_exports.py",
+      "usage": "ignore"
+    },
+    {
+      "filename": "anc/lean/scripts/dev.sh",
+      "usage": "ignore"
+    },
+    {
+      "filename": "anc/lean/scripts/env.sh",
+      "usage": "ignore"
+    },
+    {
+      "filename": "anc/lean/scripts/freeze.sh",
+      "usage": "ignore"
+    },
+    {
+      "filename": "anc/lean/scripts/gen_challenge.py",
+      "usage": "ignore"
+    },
+    {
+      "filename": "anc/lean/scripts/modules.txt",
+      "usage": "ignore"
+    },
+    {
+      "filename": "anc/lean/scripts/reference.sha256",
+      "usage": "ignore"
+    },
+    {
+      "filename": "anc/lean/scripts/seal.sh",
+      "usage": "ignore"
+    },
+    {
+      "filename": "anc/lean/scripts/targets.txt",
+      "usage": "ignore"
+    },
+    {
+      "filename": "anc/lean/scripts/verify-stage.sh",
+      "usage": "ignore"
+    }
+  ]
+}

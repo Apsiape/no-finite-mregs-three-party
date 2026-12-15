@@ -1,0 +1,111 @@
+\section{Additive measures and the Bell links}\label{sec:add}
+
+The finite-list proof chose its spectators from the proposed list. To obtain a function on all pure triples, let the list grow through a dense sequence. The uniform continuity proved in Section~\ref{sec:comparison} makes this passage possible.
+
+\begin{proof}[Proof of Theorem~\ref{thmb}]\label{proofB}
+We give the limit argument for any $\cf$ satisfying Section~\ref{sec:comparison}, and then specialize to $F_p$. This will also allow a different choice of spectators in Section~\ref{sec:signed}. Use standard coordinate spaces and identify pure triples up to local unitaries. Tensor product respects the identification because products of local unitaries are local. Reordering or regrouping registers inside each laboratory gives local unitaries, so the product is commutative and associative on these classes. By Lemma~\ref{mon} local unitaries preserve $\cf$ in both directions.
+
+\par\medskip\noindent\emph{A common subsequence.}
+Enumerate the normalized nonzero vectors with Gaussian integer coordinates over all finite formats as $\zeta_1,\zeta_2,\ldots$. Clearing denominators of rational approximations proves density in each format. Let $T_N(\psi)$ be the mean of $\Delta_Y\cf(\psi)$ over the box in Lemma~\ref{boxes} with side $N$ and list $\zeta_1,\ldots,\zeta_N$. We may also tensor each spectator with an independent pure triple drawn from any finite distribution depending on $N$. For Theorem~\ref{thmb} take this extra factor trivial.
+
+By~\eqref{inc} the averages lie in $[Z(\psi),\cf(\psi)]$. Thin the sequence successively for convergence on each $\zeta_i$, then take the $j$th index of the $j$th nested subsequence. The resulting $N_j$ give convergence on the whole dense set. For $\psi$ in total dimension $L$ and $\delta>0$, choose $\zeta_i$ in the same format at distance $t$ with $2f_L(t)<\delta/3$. By Lemma~\ref{continuity},
+\[
+ |T_{N_j}(\psi)-T_{N_k}(\psi)|
+ \le 2f_L(t)+|T_{N_j}(\zeta_i)-T_{N_k}(\zeta_i)|+2f_L(t)<\delta
+\]
+for all sufficiently large $j,k$. Thus the same subsequence works for every triple. Put
+\begin{equation}\label{measure}
+ E(\psi)=\lim_{j\to\infty}T_{N_j}(\psi),\qquad Z(\psi)\le E(\psi)\le\cf(\psi).
+\end{equation}
+
+\par\medskip\noindent\emph{Additivity and continuity.}
+The identity
+\[
+ \Delta_Y\cf(\psi\otimes\varphi)
+ =\Delta_{\varphi\otimes Y}\cf(\psi)+\Delta_Y\cf(\varphi)
+\]
+reduces additivity for $\varphi=\zeta_i$ to one unit shift of coordinate $i$. For $N\ge i$ this costs at most $2\cf(\psi)/N$, independently of all other coordinates and any extra factor. Pass to the limit, then approximate $\varphi$ within its own format. Tensoring with $\psi$ preserves trace distance, so the modulus from Lemma~\ref{continuity} on the two fixed spaces gives full additivity. The same modulus gives asymptotic continuity, since
+\[
+ \frac{2f_L(t)}{1+\log L}\le 2t+2(1+t)h_2(t/(1+t))\longrightarrow0
+ \quad(t\to0)
+\]
+uniformly in $L$.
+
+\par\medskip\noindent\emph{Adaptive instruments.}
+At any node of a finite LOCC tree, apply Lemma~\ref{mon} to its state tensored with $Y$. Subtract $\cf(Y)$ and average over the same spectators on both sides. Thus $T_N$ at the node dominates the conditional mean at its children. The children may have different formats. Refining local operations and discards as in Lemma~\ref{output} keeps every node pure. If a reported outcome is pure, every refinement of positive weight gives that same pure output. Iterating conditional expectation from the leaves to the root gives
+\[
+ T_N(\psi)\ge\sum_j w_j T_N(\varphi_j).
+\]
+For finitely many leaves take the common subsequence limit term by term.
+
+For a limit instrument retain a finite classical flag. Write $\Omega_j$ for the subnormalized output of a finite approximation at flag $j$, with the corresponding format fixed by $j$. If the ideal outputs are pure, $\tr\Omega_j\to w_j$ and $\sum_j\bra{\varphi_j}\Omega_j\ket{\varphi_j}\to1$. Refine within each flag. The mean squared distance of refined outputs to the corresponding $\varphi_j$ is $1-\sum_j\bra{\varphi_j}\Omega_j\ket{\varphi_j}$ by linearity. With $L$ the largest output dimension, concavity of $2f_L$ bounds the mean change in $E$ by a quantity tending to zero. Finite-protocol monotonicity therefore gives $E(\psi)\ge\sum_j w_j E(\varphi_j)$.
+
+For general outcomes first retain any finite collection of formats. In each retained format partition its pure states into finitely many measurable cells of diameter at most $\delta$. Request the cell as flag and replace all other formats by one fixed product output. The squared distance to a representative in each cell averages at most $\delta^2$ in the limit. The preceding approximation and the replacement of representatives by the actual outputs together cost at most $4f_L(\delta)$, using the largest retained dimension. Let $\delta\downarrow0$, then exhaust the countably many formats. Nonnegativity in~\eqref{measure} and monotone convergence give the full expectation inequality.
+
+Finally~\eqref{inc} gives $E(\GHZ)=1$, so $E\in\Tests$. Take $\cf=F_p$ and denote the resulting test by $E_p$. Proposition~\ref{exact} fixes $E_p(X_d)=A_d(p)$ for every choice of subsequence. Corollary~\ref{indepX} gives linear independence.
+\end{proof}
+
+The subsequence need not be unique. We have no convergence rate or uniqueness result for the test on general triples. A constant increment fixes the value for every choice. In particular, $E_p=Z$ on triples with separable $AB$ marginal by~\eqref{inc}.
+
+\begin{cor}\label{rank}
+The restrictions of the $E_p$ to three-qubit states have infinite-dimensional span.
+\end{cor}
+\begin{proof}
+On any $l$ distinct overlaps the vectors $(E_p(X_{d_j}))_{j=1}^l$ span $\mathbb R^l$. A nonzero annihilator would contradict Corollary~\ref{indepX}.
+\end{proof}
+
+\par\medskip\noindent\emph{The span of all tests.}
+It follows immediately that $\Tests$ has infinite-dimensional linear span. This conclusion already holds on the three-qubit family. For the particular states $\Psi_D$, ruling out exchanges with a fixed list requires information about their own evaluations. Section~\ref{sec:signed} gives that stronger separation.
+
+\begin{cor}[Vrana's Bell-pair question]\label{bells}
+For every $1<p<2$,
+\begin{equation}\label{bellsum}
+ E_p(\EPR_{AB})+E_p(\EPR_{BC})+E_p(\EPR_{AC})
+ =\left(\frac2p-1\right)+1+1=1+\frac2p>2.
+\end{equation}
+Thus $E_p$ meets Vrana's criterion~\cite[p.~16]{vdual} and lies outside the span of marginal entropies.
+\end{cor}
+\begin{proof}
+The Bell pairs on $AC$ and $BC$ have value one for $E_p$ by~\eqref{inc}. For the pair on $AB$ take $d\uparrow1$ at fixed $p$. Then $r\uparrow1$, $y_+\to2^{2/p-1}$ and $y_-\to(p-1)2^{2/p-1}$. Equations~\eqref{exactW}--\eqref{profile} and continuity give $E_p(\EPR_{AB})=2/p-1$. Product ancillas can be added or discarded locally. Each marginal entropy sums to two over the three links and equals one on GHZ. Every linear combination normalized on GHZ must therefore sum to two.
+\end{proof}
+
+\begin{lem}[Balance for all additive tests]\label{linear}
+Write $e_\psi(E)=E(\psi)$. Every exchange~\eqref{twolegs} implies
+\[
+ e_\psi=\sum_i z_i e_{g_i}\quad\text{on }\Tests.
+\]
+\end{lem}
+\begin{proof}
+Fix $E\in\Tests$. Product states are locally interconvertible and have value zero by additivity. Local discard followed by product preparation shows $E\ge0$. Any pure triple of total dimension $L$ can be prepared at one site and distributed by teleportation using at most $\log L+2$ GHZ states, allowing for ceilings. This bounds its value for every $E$.
+
+Let $\omega_E$ be a modulus of uniform continuity for $E/(1+\log L)$. For output branches as in Lemma~\ref{output}, Markov's inequality gives
+\[
+ \sum_{j:t_j>\eps^{1/4}} w_j\le\eps^{-1/4}\sum_j w_j t_j\le\eps^{1/4}
+\]
+when $\eps>0$. On the remaining branches the deviation is at most $(1+\log L)\omega_E(\eps^{1/4})$. On the exceptional ones nonnegativity bounds the shortfall by the preparation cost. Thus with $q_{\rm msg}$ qubits teleported,
+\[
+ E(\varphi)-E(\text{input})\le q_{\rm msg}
+ +(1+\log L)\omega_E(\eps^{1/4})+\eps^{1/4}(\log L+2).
+\]
+At zero error average monotonicity suffices for finite protocols. For limits, take finite approximations with additional trace error tending to zero along the block sequence. The log output dimensions are at most linear by the gross count bounds. Hence the penalty on each leg is sublinear. By additivity, division by the block sizes and passage to the net limits give
+\[
+ \sum_i z_i E(g_i)\le E(\psi)\le\sum_i z_i E(g_i).\qedhere
+\]
+\end{proof}
+
+This is the application Vrana proposed~\cite[p.~16]{vdual}. In any reversible exchange of two GHZ states for Bell pairs, the three cut entropies force one pair per link. Yet~\eqref{bellsum} values that product above $E_p(\GHZ^{\otimes2})=2$. Lemma~\ref{linear} thus reproves the inequivalence of Linden, Popescu, Schumacher and Westmoreland~\cite[discussion following Eq.~(22)]{lpsw}.
+
+\begin{cor}[Swap symmetry]\label{symmetry}
+The three Bell links together with any additional generators, each invariant up to local unitaries under the swap $\pi$ of $B,C$, admit no exchange~\eqref{twolegs} for any $X_d$. This includes the list with GHZ and W.
+\end{cor}
+\begin{proof}
+Apply Lemma~\ref{linear} to $E_p$ and to $E_p\circ\pi$, which also belongs to $\Tests$. Subtract the balances and put $J_p^\pi(\psi)=E_p(\psi)-E_p(\pi\psi)$. Symmetric resources contribute zero. The $AC$ marginal of $X_d$ is a mixture of two products by~\eqref{stateX}, and $S_B=1$, so~\eqref{inc} gives $J_p^\pi(X_d)=A_d(p)-1$.
+
+By Corollary~\ref{bells}, on the links $AB,AC,BC$ respectively the differences are
+\[
+ -2(p-1)/p,\qquad 2(p-1)/p,\qquad 0.
+\]
+By~\eqref{deficit}, $(A_d(p)-1)p/(p-1)$ tends to zero at one, yet is strictly negative throughout the interval. The required linear combination is impossible.
+\end{proof}
+
+Corollary~\ref{symmetry} answers the reversible version of the \hyperref[rohrlich]{question about the Rohrlich states}. No $X_d$ with $0<d<1$ can be converted reversibly into $h_2(\lambda_-)$ GHZ states and $1-h_2(\lambda_-)$ Bell pairs on $AB$ per copy. This obstruction does not determine the forward distillation region. It leaves open whether one can attain both rates together in the forward direction.

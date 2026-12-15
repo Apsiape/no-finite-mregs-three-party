@@ -1,0 +1,9 @@
+k=1: sign -, |det| >= 2^(-4)
+k=2: sign -, |det| >= 2^(-11)
+k=3: sign +, |det| >= 2^(-21)
+k=4: sign +, |det| >= 2^(-36)
+k=5: sign -, |det| >= 2^(-52)
+k=6: sign +, |det| >= 2^(-71)
+k=7: sign +, |det| >= 2^(-93)
+k=8: sign -, |det| >= 2^(-118)
+18 endpoint enclosures passed. All repeated-row controls contained zero.

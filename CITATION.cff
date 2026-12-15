@@ -1,0 +1,15 @@
+cff-version: 1.2.0
+message: Please cite the paper; this repository supplies its source and Lean verification.
+type: software
+title: "Pure three-qubit entanglement already needs infinitely many currencies"
+version: 2.1.0
+doi: "10.5281/zenodo.25204142"
+identifiers:
+  - type: doi
+    value: "10.5281/zenodo.25221656"
+    description: "Version 2.1.0"
+date-released: '2026-12-14'
+license: [CC-BY-4.0, MIT]
+authors: [{"family-names": "Douglas", "given-names": "Seth", "orcid": "https://orcid.org/0009-0007-4708-3252"}, {"family-names": "Mghirbi", "given-names": "Nidhal", "orcid": "https://orcid.org/0009-0005-6534-1118"}]
+keywords: ["three-qubit entanglement", "reversible entanglement generating set", "MREGS", "LOCC", "entanglement measures", "Lean 4", "formal verification"]
+abstract: "Two parties can reversibly convert pure entanglement to Bell pairs at the entropy rate. In 1999 Bennett, Popescu, Rohrlich, Smolin and Thapliyal asked whether finitely many currencies suffice for more parties. We prove that no finite list suffices even for pure three-qubit states. A list of k pure states of arbitrary finite dimensions can reversibly generate at most k members of an explicit one-parameter family of Rohrlich states studied by Groisman, Linden and Popescu. We allow collective local operations with unlimited classical and sublinear quantum communication. Generators may appear on both sides at bounded rates. Only net rates must match, with vanishing trace distance on the whole output. We prove the existence of fully additive, asymptotically continuous measures monotone on average under local operations and classical communication. Their explicit values on distinct family members are linearly independent functions of a real parameter. The bound and these properties of the measures are formally verified in Lean. Their values on the three Bell pairs sum to more than two, answering a question of Vrana. The three Bell pairs, GHZ and W together cannot generate even one member reversibly. In larger dimensions we bound the loss on a round trip through any fixed list."

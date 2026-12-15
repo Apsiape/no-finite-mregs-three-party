@@ -1,0 +1,30 @@
+Reference directory = version 2.0.0 sources
+SHA-256 computed from the supplied paper and sources
+9afb521d7dd94e07a258ca81f3a57d332e4c41abba7cb26468a9c2c2bb360897  paper.pdf
+5b6c117e76559b794096598f09972049643fd9f105680b0fa12b4a271fd83783  paper/introduction.tex
+e636692f3f14ed4da03a547b8e6f8e48b2e55cf92485a5f5aab710c2d16922d5  paper/counting.tex
+21fc7c01befda79b773f1f5e51a2ce7642ae84e3922b76b94a61882a70b0d78d  paper/additivity.tex
+178e5d61253910f985b73a46d411cdc5ba0a2e239051505a1ecfe7e0d35ba1b5  paper/main.tex
+Pages:           27
+Page size:       595.276 x 841.89 pts (A4)
+p. 2 | found 1.2    Reversible generation and net rates
+p. 2 | found (2)
+p. 3 | found Theorem A (Three qubits)
+p. 3 | found Corollary 1.1.
+p. 3 | found Theorem B (Additive measures)
+p. 7 | found Lemma 3.1 (
+p. 8 | found Lemma 3.2 (
+p. 8 | found Lemma 3.3 (
+p. 10 | found Lemma 4.1.
+p. 10 | found Lemma 4.2 (
+p. 11 | found Lemma 5.1 (
+p. 12 | found Proposition 5.2 (
+p. 12 | found Lemma 6.1 (
+p. 13 | found Corollary 6.2.
+p. 13 | found Lemma 6.3 (
+p. 13 | found Proof of Theorem A.
+p. 14 | found (20)
+p. 14 | found Proof of Theorem B.
+p. 14 | found (21)
+p. 15 | found Adaptive instruments.
+p. 15 | found For general outcomes

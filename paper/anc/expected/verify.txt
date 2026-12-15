@@ -1,0 +1,1 @@
+All finite rules passed. Missing phase and reversed Y sign rejected.

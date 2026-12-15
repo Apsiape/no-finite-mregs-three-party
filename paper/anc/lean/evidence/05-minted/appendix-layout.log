@@ -1,0 +1,28 @@
+This is pdfTeX, Version 3.141592653-2.6-1.40.28 (MiKTeX 25.12) (preloaded format=pdflatex 2026.12.12)  14 DEC 2026 19:48
+Standalone layout test, two LaTeX passes. A4 article, 11pt and 1.08 inch margins.
+a830efba31b0baf708e8df035da8635bfb6dc97a33363427db671086c407771c  LEAN-APPENDIX.tex
+\pdfoutput=1
+\documentclass[11pt,a4paper]{article}
+\usepackage[T1]{fontenc}
+\usepackage{lmodern}
+\usepackage{amsmath,amssymb,amsthm,mathtools}
+\usepackage[margin=1.08in]{geometry}
+\PassOptionsToPackage{nopatch=footnote}{microtype}
+\usepackage{booktabs,array,enumitem,microtype,xcolor}
+\usepackage{tikz}
+\usepackage[font=small,labelfont=bf,margin=1.5em]{caption}
+\captionsetup{labelsep=period}
+\setlength{\textfloatsep}{18pt plus 4pt minus 2pt}
+\usepackage[unicode,colorlinks=true,linkcolor=blue!45!black,citecolor=blue!45!black,urlcolor=blue!45!black]{hyperref}
+\raggedbottom
+\clubpenalty=10000
+\widowpenalty=10000
+\setlength{\emergencystretch}{1.5em}
+\begin{document}
+\appendix
+\input{text}
+\end{document}
+Package: infwarerr 2019/12/03 v1.5 Providing info/warning/error messages (HO)
+Package epstopdf Warning: Shell escape feature is not enabled.
+Output written on wrapper.pdf (1 page, 134908 bytes).
+Overfull boxes = 0

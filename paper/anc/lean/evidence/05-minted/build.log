@@ -1,0 +1,81 @@
+⚠ [3028/3035] Built Mregs.Foundation (1.4s)
+warning: Mregs/Foundation.lean: imports `Mathlib.LinearAlgebra.Dimension.Finite` from package `mathlib`, which is designed for use with the module system; consider adding `module` to the start of this file
+warning: Mregs/Foundation.lean: imports `Mathlib.Algebra.BigOperators.Field` from package `mathlib`, which is designed for use with the module system; consider adding `module` to the start of this file
+warning: Mregs/Foundation.lean: imports `Mathlib.Analysis.SpecificLimits.Basic` from package `mathlib`, which is designed for use with the module system; consider adding `module` to the start of this file
+warning: Mregs/Foundation.lean: imports `Mathlib.LinearAlgebra.Dimension.Constructions` from package `mathlib`, which is designed for use with the module system; consider adding `module` to the start of this file
+warning: Mregs/Foundation.lean: imports `Mathlib.Tactic.Linarith` from package `mathlib`, which is designed for use with the module system; consider adding `module` to the start of this file
+warning: Mregs/Foundation.lean: imports `Mathlib.Tactic.FieldSimp` from package `mathlib`, which is designed for use with the module system; consider adding `module` to the start of this file
+warning: Mregs/Foundation.lean: imports `Mathlib.Tactic.Positivity` from package `mathlib`, which is designed for use with the module system; consider adding `module` to the start of this file
+warning: Mregs/Foundation.lean: imports `Mathlib.Tactic.Ring` from package `mathlib`, which is designed for use with the module system; consider adding `module` to the start of this file
+warning: Mregs/Foundation.lean: imports `Mathlib.Analysis.SpecialFunctions.Pow.Deriv` from package `mathlib`, which is designed for use with the module system; consider adding `module` to the start of this file
+warning: Mregs/Foundation.lean: imports `Mathlib.Analysis.SpecialFunctions.Pow.Asymptotics` from package `mathlib`, which is designed for use with the module system; consider adding `module` to the start of this file
+warning: Mregs/Foundation.lean: imports `Mathlib.Analysis.Calculus.Deriv.MeanValue` from package `mathlib`, which is designed for use with the module system; consider adding `module` to the start of this file
+warning: Mregs/Foundation.lean: imports `Mathlib.MeasureTheory.Integral.IntervalIntegral.FundThmCalculus` from package `mathlib`, which is designed for use with the module system; consider adding `module` to the start of this file
+warning: Mregs/Foundation.lean: imports `Mathlib.Analysis.Matrix.Order` from package `mathlib`, which is designed for use with the module system; consider adding `module` to the start of this file
+warning: Mregs/Foundation.lean: imports `Mathlib.Analysis.Matrix.Spectrum` from package `mathlib`, which is designed for use with the module system; consider adding `module` to the start of this file
+warning: Mregs/Foundation.lean: imports `Mathlib.Analysis.MeanInequalities` from package `mathlib`, which is designed for use with the module system; consider adding `module` to the start of this file
+warning: Mregs/Foundation.lean: imports `Mathlib.Analysis.Convex.SpecificFunctions.Basic` from package `mathlib`, which is designed for use with the module system; consider adding `module` to the start of this file
+warning: Mregs/Foundation.lean: imports `Mathlib.Analysis.Convex.SpecificFunctions.Pow` from package `mathlib`, which is designed for use with the module system; consider adding `module` to the start of this file
+warning: Mregs/Foundation.lean: imports `Mathlib.Analysis.SpecialFunctions.Log.NegMulLog` from package `mathlib`, which is designed for use with the module system; consider adding `module` to the start of this file
+✔ [3029/3036] Built Mregs.Profile (4.3s)
+✔ [3030/3037] Built Mregs.Accounting (2.9s)
+✔ [3031/3037] Built Mregs.Schmidt (2.6s)
+✔ [3032/3037] Built Mregs.Certificate (3.4s)
+✔ [3033/3037] Built Mregs.Integral (1.5s)
+✔ [3034/3038] Built Mregs.Independence (2.5s)
+✔ [3035/3039] Built Mregs.Tensor (2.8s)
+✔ [3036/3040] Built Mregs.Cost (2.2s)
+✔ [3037/3041] Built Mregs.Compression (2.5s)
+✔ [3038/3042] Built Mregs.Atoms (1.8s)
+✔ [3039/3043] Built Mregs.Bell (5.2s)
+✔ [3040/3044] Built Mregs.State (2.1s)
+✔ [3041/3045] Built Mregs.Measurement (1.7s)
+✔ [3042/3046] Built Mregs.Exact (2.9s)
+✔ [3043/3047] Built Mregs.Jensen (2.5s)
+✔ [3044/3048] Built Mregs.Entropy (2.9s)
+✔ [3045/3049] Built Mregs.Instrument (2.4s)
+✔ [3046/3050] Built Mregs.Physical (2.5s)
+✔ [3047/3051] Built Mregs.Channels (2.5s)
+✔ [3048/3052] Built Mregs.Products (2.2s)
+✔ [3049/3053] Built Mregs.Mixing (1.9s)
+✔ [3050/3054] Built Mregs.Ratios (2.7s)
+✔ [3051/3055] Built Mregs.Quadratic (1.9s)
+✔ [3052/3056] Built Mregs.Processing (2.2s)
+✔ [3053/3057] Built Mregs.Normalize (2.5s)
+✔ [3054/3058] Built Mregs.Discard (2.5s)
+✔ [3055/3059] Built Mregs.Size (2.4s)
+✔ [3056/3060] Built Mregs.Modulus (2.3s)
+✔ [3057/3061] Built Mregs.Distance (2.0s)
+✔ [3058/3062] Built Mregs.Cut (2.1s)
+✔ [3059/3062] Built Mregs.Boxes (2.2s)
+✔ [3060/3063] Built Mregs.Local (3.3s)
+✔ [3061/3064] Built Mregs.Systems (1.7s)
+✔ [3062/3065] Built Mregs.Reindex (2.3s)
+✔ [3063/3066] Built Mregs.Moves (1.7s)
+✔ [3064/3067] Built Mregs.GHZ (3.6s)
+✔ [3065/3068] Built Mregs.Whole (2.3s)
+✔ [3066/3069] Built Mregs.Measures (1.7s)
+✔ [3067/3070] Built Mregs.Teleport (3.0s)
+✔ [3068/3071] Built Mregs.Links (10s)
+✔ [3069/3072] Built Mregs.Transfer (1.9s)
+✔ [3070/3073] Built Mregs.Network (2.2s)
+✔ [3071/3074] Built Mregs.Choi (2.2s)
+✔ [3072/3075] Built Mregs.LocalMap (2.6s)
+✔ [3073/3076] Built Mregs.Refine (1.0s)
+✔ [3074/3077] Built Mregs.Circuit (1.0s)
+✔ [3075/3078] Built Mregs.ChannelCount (1.6s)
+✔ [3076/3079] Built Mregs.Identity (1.8s)
+✔ [3077/3080] Built Mregs.Coarse (2.6s)
+✔ [3078/3081] Built Mregs.TraceNorm (2.1s)
+✔ [3079/3082] Built Mregs.Budget (2.3s)
+✔ [3080/3083] Built Mregs.Net (1.5s)
+✔ [3081/3084] Built Mregs.Repertoire (1.9s)
+✔ [3082/3085] Built Mregs.Flags (2.4s)
+✔ [3083/3086] Built Mregs.SupportTests (2.4s)
+✔ [3084/3087] Built Mregs.OutcomeLaw (2.1s)
+✔ [3085/3088] Built Mregs.Exhaustion (1.7s)
+✔ [3087/3091] Built Mregs.Tests (1.5s)
+✔ [3088/3091] Built Mregs.Checks (2.1s)
+✔ [3089/3091] Built Mregs.MainResults (1.4s)
+✔ [3090/3091] Built Solution (1.3s)
+Build completed successfully (3091 jobs).

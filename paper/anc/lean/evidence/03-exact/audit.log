@@ -1,0 +1,16 @@
+212 targets in 18 modules
+212 audited targets
+AXIOMS PASS
+Build completed successfully (3027 jobs).
+e2bfdea48cd6508d098f4837889389125aab462957cf09d322ac9ff5df8e5510  .lake/audit/Challenge.ndjson
+fb46a427a7303b4c3e34365457cc2e5a5e6406c3ee0c7b39123b528904443274  .lake/audit/Solution.ndjson
+challenge declarations: 50916
+solution declarations: 50917
+targets: 212; statement closure: 6391
+axioms in Challenge closure: ['Classical.choice', 'Quot.sound', 'propext']
+axioms in Solution closure: ['Classical.choice', 'Quot.sound', 'propext']
+SECONDARY CHECK PASS: matching signatures and definition closure, permitted axioms
+Lean default kernel accepts the solution
+leanchecker exit 0
+nanoda_bin exit 0
+AUDIT PASS

@@ -1,0 +1,1 @@
+Partial transposes, 24 permutations and oriented amplitudes passed.

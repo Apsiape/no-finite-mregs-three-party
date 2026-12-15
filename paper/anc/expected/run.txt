@@ -1,0 +1,6 @@
+evaluation: matched
+independence: matched
+arithmetic: matched
+matrices: matched
+verify: matched
+All five checks passed.
