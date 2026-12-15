@@ -2,12 +2,12 @@ cff-version: 1.2.0
 message: Please cite the paper; this repository supplies its source and Lean verification.
 type: software
 title: "Pure three-qubit entanglement already needs infinitely many currencies"
-version: 2.1.1
+version: 2.1.2
 doi: "10.5281/zenodo.25204142"
 identifiers:
   - type: doi
-    value: "10.5281/zenodo.25222141"
-    description: "Version 2.1.1"
+    value: "10.5281/zenodo.25224103"
+    description: "Version 2.1.2"
 date-released: '2026-12-14'
 license: [CC-BY-4.0, MIT]
 authors: [{"family-names": "Douglas", "given-names": "Seth", "orcid": "https://orcid.org/0009-0007-4708-3252"}, {"family-names": "Mghirbi", "given-names": "Nidhal", "orcid": "https://orcid.org/0009-0005-6534-1118"}]

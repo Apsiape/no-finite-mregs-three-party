@@ -1,8 +1,8 @@
 # Pure three-qubit entanglement already needs infinitely many currencies
 
-Seth Douglas and Nidhal Mghirbi. Version 2.1.1, December 2026. DOI for all versions:
-[10.5281/zenodo.25204142](https://doi.org/10.5281/zenodo.25204142); version 2.1.1:
-[10.5281/zenodo.25222141](https://doi.org/10.5281/zenodo.25222141).
+Seth Douglas and Nidhal Mghirbi. Version 2.1.2, December 2026. DOI for all versions:
+[10.5281/zenodo.25204142](https://doi.org/10.5281/zenodo.25204142); version 2.1.2 (the arXiv version):
+[10.5281/zenodo.25224103](https://doi.org/10.5281/zenodo.25224103).
 
 **This is a preprint. It has not been peer reviewed.**
 
@@ -34,7 +34,7 @@ and D and Sections 8-11 are not formalized.
 
 ## Contents and reproduction
 
-- `no-finite-mregs-three-party-v2.1.1.pdf`: the paper (28 pages).
+- `no-finite-mregs-three-party-v2.1.2.pdf`: the paper (28 pages).
 - `paper/`: the LaTeX source. Build with `pdflatex main.tex` (three passes). `paper/SHA256SUMS` lists every source file.
 - `paper/anc/`: exact checks in Python with the standard library. Run `python -I -B run.py` there.
 - `paper/anc/lean/`: the Lean project. From a fresh clone, in that folder:
@@ -48,7 +48,7 @@ and D and Sections 8-11 are not formalized.
 
   `CLEAN-CLONE.md` there records such a run. The README there also describes the full acceptance run with the
   comparator and both kernel replays.
-- `CHANGES-2.1.1.md`: the changes in this version.
+- `CHANGES-2.1.2.md`: the changes in this version.
 
 ## Licensing
 

@@ -55,7 +55,7 @@ lake build Challenge
 lake env lean Audit.lean
 ```
 
-The first command downloads the prebuilt Mathlib at the pinned commit. The second compiles the 61 project modules and the default target `Solution`. The third compiles the statement file, which imports only Mathlib. The fourth prints the axioms of all 571 targets, which must be `propext`, `Classical.choice` and `Quot.sound` only. [CLEAN-CLONE.md](CLEAN-CLONE.md) records a run of these commands on a fresh clone.
+The first command downloads the prebuilt Mathlib at the pinned commit. The second compiles the 61 project modules and the default target `Solution`. The third compiles the statement file, which imports only Mathlib. The fourth prints the axioms of all 571 targets, which must be `propext`, `Classical.choice` and `Quot.sound` only. [CLEAN-CLONE.md](CLEAN-CLONE.md) records the v2.1.0 clean build with resource flags on the axiom check. The 80 files listed in `scripts/reference.sha256` have the same hashes in v2.1.1.
 
 **Full acceptance.** The comparator and both kernel replays need further tools. Use the pinned Lean 4.35.0 toolchain, prebuilt Mathlib at `56a005855ea17e0b0958f73ec801ae140b0a1679` and the matching comparator distribution including `leanexport`, `leanchecker` and `nanoda_bin`. This package excludes `.lake`. The wrappers in `scripts/env.sh` look for the toolchain at `.lake/sdk` (a link to the Lean 4.35.0 toolchain directory suffices) and otherwise at the elan path set there. They also expect the built cache in `.lake/packages`, bubblewrap at `.lake/bin/bwrap`, a Python 3 executable or link at `.lake/bin/python`, and directories `.lake/home`, `.lake/tmp` and `.lake/sdk`. Use a context permitting the read-only mounts. Retain the shared dependencies read-only. No dependency build is required.
 
@@ -69,3 +69,21 @@ bash scripts/accept.sh
 The clean check verifies [the source freeze](scripts/reference.sha256) before and after compilation. It gates builds on at least 8 GB available memory and no competing Lean process. It sets `LEAN_NUM_THREADS=1` and uses `-j1 -M6144`. Current logs go to `.lake/accept` and full exports to `.lake/audit`. Archived [evidence](evidence/05-minted/stages.log) stays unchanged.
 
 The [generator](scripts/gen_challenge.py) uses [the module order](scripts/modules.txt) to produce the modular [solution](Solution.lean), standalone [challenge](Challenge.lean), target list, comparator configuration and axiom queries. The comparator checks two compilations of shared source. The [independent comparison](scripts/compare_exports.py) also follows definitions in the signatures. Neither comparison decides whether a physical definition is faithful to the manuscript. That correspondence is documented separately.
+
+## Checking the arXiv copy
+
+Run `sha256sum -c SHA256SUMS` in this directory to verify the files as distributed.
+The arXiv package omits the six zero-byte `nanoda.log` files because upload processing can discard empty files.
+The proof sources, scripts, nonempty evidence and historical `prior-evidence.sha256` are unchanged.
+The historical list includes five of those empty logs. To check it in a fresh extraction, first restore the
+empty files in the six evidence directories. From this directory, run
+
+```sh
+for dir in evidence/01-accounting evidence/02-analysis evidence/03-exact evidence/04-complete evidence/04a-local evidence/05-minted
+do
+    test -e "$dir/nanoda.log" || touch "$dir/nanoda.log"
+done
+sha256sum -c evidence/05-minted/prior-evidence.sha256
+```
+
+The [versioned preprint](https://doi.org/10.5281/zenodo.25222141) retains the original distribution.

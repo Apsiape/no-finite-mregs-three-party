@@ -63,7 +63,7 @@ b2c6ee6a39c8f8c75d3cedcc34b11dec56bd9578a0aab4ebddfeb602305173fd  ./Mregs/TraceN
 28211d7bc4f51c7d4b6fd0abb909486cb62c8e4c028195cde8811190ecb49b1e  ./Mregs/Transfer.lean
 91b26c0c52e5a3c3c27e0a919df3552662882e0e42c98fc9687fe8d9982a4fa0  ./Mregs/Whole.lean
 95ead560b7a7251da301b223111855e46d1a80c6d1037ecae35de12734d70324  ./PROOF-CHOICES.md
-09f31f45addc9e7fb3e34f0727a3fd6bb178794b1a4527580496f6b0ae997ecd  ./README.md
+17f4d673b8af98a93533d55952620fded4f2e90e4859c96199382f6d5f95e803  ./README.md
 11fdffb0b985c4b0965067aab71c1ee74f0d2b56da8529824959bec001e1bb22  ./RECEIPT.md
 e33d3deb651bcba9a1806111d39800be52a2bafb3add9e1467f0c8f3c10670ff  ./STATEMENTS.md
 c3cd95df864baf226ef2eaf0086a4e5a7da56592f6ac22f703f3bc05be38c72c  ./Solution.lean
@@ -77,7 +77,6 @@ d76f49be4bebc097dcb033eee4603c3bf99f58ec488ec9d22c6b45088d000226  ./evidence/01-
 b4a5a2119e1d34b46527d63317f417c74261b65eeb93f14026389da2519c2ead  ./evidence/01-accounting/leanchecker.log
 d571561563c98a3c9e180800572aaf5771d0281db916136f2199b028f6242391  ./evidence/01-accounting/memory.log
 adac240c03a335253c1eada56aa9e9bc84de6934d26206a4ee58f48cc50efae3  ./evidence/01-accounting/nanoda.json
-e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855  ./evidence/01-accounting/nanoda.log
 9e9bce6bce88331dd29ca40a89ad9ef9dc7deebcca86fef856111e5455e58aa2  ./evidence/01-accounting/reference.log
 3808aaa8063895fa37b8639d87e13512b513dfcea2d4a7ae104ddfa1d7e3a351  ./evidence/01-accounting/reference.sha256
 97abb239354f4f6d7199a891b2243e94d7089aff50fb8d0dadbb02697e84e1f2  ./evidence/01-accounting/stages.log
@@ -93,7 +92,6 @@ ef1220734ce5e3ce9f30874eefd0b98b6c7eebaced297066022b208cdd684273  ./evidence/02-
 b4a5a2119e1d34b46527d63317f417c74261b65eeb93f14026389da2519c2ead  ./evidence/02-analysis/leanchecker.log
 2523df0812271f97fcaa0e8f2a6cf5b79c0bbc78c9fc536e8e8a1f5dc6196f4d  ./evidence/02-analysis/memory.log
 adac240c03a335253c1eada56aa9e9bc84de6934d26206a4ee58f48cc50efae3  ./evidence/02-analysis/nanoda.json
-e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855  ./evidence/02-analysis/nanoda.log
 541ef550b595d1620708625bad9642418f9d136e4ba929d66b953592c9e5d667  ./evidence/02-analysis/reference.log
 1367ba3a9a44c89d9e72fde20ec94e325c8307bbb9fb02a98dc2282cab313264  ./evidence/02-analysis/reference.sha256
 5904503f458070077ac2ed053bd597849b50ec8b360cc92306695cdd6da8de0b  ./evidence/02-analysis/stages.log
@@ -109,7 +107,6 @@ bec152bff0d817dfb8968c9fde3aae60e7419dca28320dc3a4c3032c306ddc68  ./evidence/03-
 b4a5a2119e1d34b46527d63317f417c74261b65eeb93f14026389da2519c2ead  ./evidence/03-exact/leanchecker.log
 ed2ee626f970dd24642ff4e960a74a62a4b6e5e32f09dfd14686834152706e32  ./evidence/03-exact/memory.log
 adac240c03a335253c1eada56aa9e9bc84de6934d26206a4ee58f48cc50efae3  ./evidence/03-exact/nanoda.json
-e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855  ./evidence/03-exact/nanoda.log
 84ded758d72a090547024c08d4788170e9202525cbc00526d32edcbde8c2cecb  ./evidence/03-exact/reference.log
 917e364995dc6c3d2414c8528b16c9cfd954d627b30c78f56e8447a80da3b615  ./evidence/03-exact/reference.sha256
 dd29ac2620a3ade06439556d9e06a470075d40b32992f706c86dbf9102f7dd4f  ./evidence/03-exact/stages.log
@@ -126,7 +123,6 @@ cb46444fbf8dd7648b8869edbd2d9a610e0f31b366eeebc2bc643203dc8787b8  ./evidence/04-
 b4a5a2119e1d34b46527d63317f417c74261b65eeb93f14026389da2519c2ead  ./evidence/04-complete/leanchecker.log
 b4153ff78c8a155559de1068b80a87a223280d96dcb0e7256aeb459653ab11fc  ./evidence/04-complete/memory.log
 adac240c03a335253c1eada56aa9e9bc84de6934d26206a4ee58f48cc50efae3  ./evidence/04-complete/nanoda.json
-e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855  ./evidence/04-complete/nanoda.log
 4cfe4b59c279ba206ff7953838398278143d08fc620cc7205d816653e310ee6b  ./evidence/04-complete/reference.log
 14e488121f102b32fe7cb5122cb773cd11e4bd41ce09ecea04cdb7cde1bf4a4a  ./evidence/04-complete/reference.sha256
 a7d46eb60515066926cc60c92f97f48126e584ec8035583e80c4cba3b4f84391  ./evidence/04-complete/stages.log
@@ -142,7 +138,6 @@ f9e454fd25b8d84a2af2574aab4ab1769de442b5cc666bbc678fad3fee7e7d14  ./evidence/04a
 b4a5a2119e1d34b46527d63317f417c74261b65eeb93f14026389da2519c2ead  ./evidence/04a-local/leanchecker.log
 61bcb3ec2a7e643f51f07ee03c05b6b14d84e3c00bfcec58e51e935016c5b260  ./evidence/04a-local/memory.log
 adac240c03a335253c1eada56aa9e9bc84de6934d26206a4ee58f48cc50efae3  ./evidence/04a-local/nanoda.json
-e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855  ./evidence/04a-local/nanoda.log
 8b59b810e2641a2f94bec945a786b496abd1b8033d9dfb2957d208445be30f9d  ./evidence/04a-local/reference.log
 5a7566182b1acbb443daab1cb456490126cecdb7afb5b6adc1b1a3068ab0240f  ./evidence/04a-local/reference.sha256
 17b15d9115df98f2fbf5ac0bb58b0fd81f1ef8b53c3ca82bb1a0c730c6f711c7  ./evidence/04a-local/stages.log
@@ -159,7 +154,6 @@ e5b073d1faa6091fefc9ae8d53c17e3211cc9bb15eaf23e8162f2cc84f33ce01  ./evidence/05-
 b4a5a2119e1d34b46527d63317f417c74261b65eeb93f14026389da2519c2ead  ./evidence/05-minted/leanchecker.log
 0fddf867203d15ab407d5e2cec6639f99d212c787903a20f4542b041195c6f54  ./evidence/05-minted/memory.log
 adac240c03a335253c1eada56aa9e9bc84de6934d26206a4ee58f48cc50efae3  ./evidence/05-minted/nanoda.json
-e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855  ./evidence/05-minted/nanoda.log
 bd4761005e482a6ae3b2cee801cb050db15b59a53a6647132b5718ef28af8785  ./evidence/05-minted/paper-source.log
 2be777dee6d4b9e377ebf22e31f872ac7e504fa56e5e2ddc0eff1d39eeb56839  ./evidence/05-minted/prior-evidence.sha256
 e4923713ab309d254680bf8d250cedf14dc10305bcbf4d49b545d05087c18e6a  ./evidence/05-minted/reference.log
