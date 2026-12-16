@@ -1,11 +1,33 @@
 \section{Discussion}\label{sec:discuss}
 
-The two records in~\eqref{stateX} can be chosen arbitrarily close to one another. The curves remain linearly independent on restricting $d$ to any open subinterval of $(0,1)$. The obstruction is to recovering the same first-order resources. Preparation alone is possible from GHZ by making Bell links and teleporting.
+The two records in~\eqref{stateX} can be chosen arbitrarily close to one another. The curves remain linearly independent on restricting $d$ to any open subinterval of $(0,1)$. One GHZ state can prepare one $X_d$ deterministically~\cite[Eq.~(S262)]{gwq}. Gu, Wang and Qiu also give a positive lower bound on the total cut entropy lost per copy on at least one target when $k$ pure generators prepare $k+1$ distinct family members under separable channels~\cite[Eqs.~(S323) and (S327)]{gwq}.
 
-If the active types may vary with the block, a countable dense set of three-qubit states suffices. For each $n$ choose a member within trace distance $n^{-2}$ of the target. The identity channel in either direction incurs error at most $n\cdot n^{-2}$ on the tensor power, by telescoping. With fixed types the minimum is the continuum (Section~\ref{sec:count}). How many fixed types suffice to keep the round-trip loss below a given tolerance for all three-qubit targets? How fast does this number grow as the tolerance decreases?
+If the active types may vary with the block, a countable dense set of three-qubit states suffices. For each $n$ choose a member within trace distance $n^{-2}$ of the target. The identity channel in either direction incurs error at most $n\cdot n^{-2}$ on the tensor power, by telescoping. With fixed finite support per target the minimum is the continuum (Section~\ref{sec:count} and~\cite[Sec.~S4.3]{gwq}). How many fixed types suffice to keep the round-trip loss below a given tolerance for all three-qubit targets? How fast does this number grow as the tolerance decreases?
 
-For the antisymmetric family it remains to determine the leading loss constant in Theorem~\ref{thmd}, to find an explicit threshold for Corollary~\ref{large} and to decide whether the evaluations $e_{\Psi_D}$ are independent without the spacing condition. The formulas for $X_d$ also raise a question about other states. For which marginals is the increment in~\eqref{exactW} independent of the spectator? Such marginals give exact values without evaluating the limit~\eqref{measure}.
+For the antisymmetric family it remains to determine the leading loss constant in Theorem~\ref{thmd}, to find an explicit threshold for Corollary~\ref{large} and to decide whether the evaluations $e_{\Psi_D}$ are independent without the spacing condition. The formulas for $X_d$ also raise a question about other states. For which marginals is the one-copy increment of $W_p$ in~\eqref{exactW} independent of every spectator? Such marginals give exact values without evaluating the limit~\eqref{measure}.
 
+\paragraph{Note added.}
+Gu, Wang and Qiu~\cite{gwq} (arXiv submission, 14 December 2026,
+13:57:42 UTC) prove the same sharp bound of $k$ members for $k$
+generators on the family $\chi_{(1-d)/2}=X_d$. Their count for
+nonnegative supply rates holds even at fixed joint trace-distance
+error below one. We became aware of Gu, Wang and Qiu~\cite{gwq}
+after the first version of this paper was submitted.
+The three-qubit result in this paper appears in
+\href{https://doi.org/10.5281/zenodo.25218580}{Zenodo v2.0.0}
+(record created 15~December 2026, 01:48:18~UTC). We allow signed
+net rates in~\eqref{twolegs} with vanishing joint error. Our
+curves~\eqref{profile} agree with their cut entropy plus marginal
+intercept at $s=2/p-1$. Gu, Wang and Qiu also exclude the proposed
+joint GHZ and Bell yield in each conversion direction~\cite[Fig.~1 and Secs.~S6.2--S6.3]{gwq}.
+This paper and our work on general three-party states in
+\href{https://doi.org/10.5281/zenodo.25204143}{Zenodo~v1.0.0}
+(record created 14~December 2026, 17:26:05~UTC) both use the cut argument
+of Linden, Popescu, Schumacher and Westmoreland~\cite[Eq.~(22)]{lpsw}, relative
+entropy to a set of subnormalized operators, Winter's continuity argument~\cite[Lemma~7]{winter} and additive
+tests for two-sided exchanges.
+
+\clearpage
 \section*{How this work was done}\phantomsection\label{method}
 \addcontentsline{toc}{section}{How this work was done}
 

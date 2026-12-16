@@ -1,4 +1,6 @@
 \pdfoutput=1
+\pdftrailerid{}
+\newcommand{\DoNotLoadEpstopdf}{}
 \documentclass[11pt,a4paper]{article}
 \usepackage[T1]{fontenc}
 \usepackage{lmodern}
@@ -58,41 +60,57 @@
 \title{\vspace{-2.5em}Pure three-qubit entanglement\\already needs infinitely many currencies}
 \author{\begin{tabular}{@{}c@{\qquad}c@{}}Seth Douglas & Nidhal Mghirbi\\[-1pt]\small\href{https://orcid.org/0009-0007-4708-3252}{0009-0007-4708-3252} & \small\href{https://orcid.org/0009-0005-6534-1118}{0009-0005-6534-1118}\end{tabular}\\[3pt]\normalsize\href{https://finite.works}{finite.works}}
 \date{\normalsize December 2026\vspace{-1.2em}}
+\makeatletter
+\renewcommand{\tableofcontents}{%
+  \par\medskip\noindent\textbf{\contentsname}\par\smallskip
+  \renewcommand{\l@section}[2]{\noindent\textbf{##1}\hfill\textbf{##2}\par}%
+  \renewcommand{\numberline}[1]{\makebox[1.9em][l]{##1}}%
+  \setlength{\baselineskip}{11.4pt}%
+  \@starttoc{toc}}
+\makeatother
 \begin{document}
 \maketitle
+\begingroup
+\renewenvironment{abstract}{\small\noindent\textbf{Abstract.}\enspace\ignorespaces}{\par\medskip}
 \begin{abstract}
-Two parties can reversibly convert pure entanglement to Bell pairs at the entropy rate. In 1999 Bennett, Popescu, Rohrlich, Smolin and Thapliyal asked whether finitely many currencies suffice for more parties. We prove that no finite list suffices even for pure three-qubit states. A list of k pure states of arbitrary finite dimensions can reversibly generate at most k members of an explicit one-parameter family of Rohrlich states studied by Groisman, Linden and Popescu. We allow collective local operations with unlimited classical and sublinear quantum communication. Generators may appear on both sides at bounded rates. Only net rates must match, with vanishing trace distance on the whole output. We prove the existence of fully additive, asymptotically continuous measures monotone on average under local operations and classical communication. Their explicit values on distinct family members are linearly independent functions of a real parameter. Their values on the three Bell pairs sum to more than two, answering a question of Vrana. The three Bell pairs, GHZ and W together cannot generate even one member reversibly. In larger dimensions we bound the loss on a round trip through any fixed list.
+Bennett, Popescu, Rohrlich, Smolin and Thapliyal asked whether a finite set of entangled states can reversibly generate all pure states of three parties. We prove that $k$ pure generators of arbitrary finite local dimensions cover at most $k$ members of a one-parameter family of three-qubit Rohrlich states. Thus no finite list suffices. Gu, Wang and Qiu (arXiv:2612.22293v1) prove the same sharp count for nonnegative supply rates, even at fixed joint trace-distance error below one. We allow generators on both sides of each conversion at bounded rates. Only the net rates must match, and they may be signed. We require vanishing trace distance on the entire output and allow collective local operations, unlimited classical communication and sublinear quantum communication. We prove the existence of fully additive, asymptotically continuous measures on pure triples that are monotone on average under local operations and classical communication. Their values on this family coincide, after reparametrization, with the linearly independent curves of Gu, Wang and Qiu. Lean verifies the count, its no-finite-list corollary and the additive-measure theorem, including the formula on the family. The sum of each measure's values on the three Bell links exceeds two, meeting Vrana's criterion. The three links together with GHZ and W fail for every interior member, even with signed exchanges. For a family of antisymmetric purifications we bound the loss on a round trip through any fixed finite list.
 \end{abstract}
+\endgroup
 \noindent
-GHZ and the three Bell pairs were once conjectured to suffice~\cite[p.~1]{avc}. Even three qubits require infinitely many currencies. No finite list of standard states, even one including W, can account reversibly for all the entanglement in a three-party network.
+GHZ and the three Bell pairs were once conjectured to suffice~\cite[p.~1]{avc}. Even three qubits require infinitely many currencies~\cite{gwq}. We prove the sharp count with signed net rates.
 \newcommand{\publicationnote}{%
 \begin{center}\small\begin{minipage}{.96\linewidth}\centering
 The language models Claude Opus 5.5, Claude Fable 5.2, GPT-6.2 Sol, GPT-6.2 Astra and GPT-6.3 Astra assisted with this work. The authors take responsibility for every claim (see How this work was done).
-\par\smallskip\phantomsection\label{archive}Programs, checks and the Lean project: \href{https://doi.org/10.5281/zenodo.25204142}{doi:10.5281/zenodo.25204142}.
+\par\smallskip\phantomsection\label{archive}\href{https://arxiv.org/abs/2612.23769}{arXiv:2612.23769}. Archive, programs and Lean sources at \href{https://doi.org/10.5281/zenodo.25204142}{doi:10.5281/zenodo.25204142}.\par
+The one-sided exclusion and round-trip bounds for antisymmetric purifications (Theorems~\ref{thmc} and~\ref{thmd}) were first deposited there in version~1.0.0 (14~December 2026, 17:26:05~UTC). Theorem~\ref{thma} for three qubits was first deposited there in version~2.0.0 (15~December 2026, 01:48:18~UTC).
 \end{minipage}\end{center}}
 \publicationnote
 \noindent{\small\textit{Keywords}\quad three-qubit entanglement, reversible entanglement generating set, MREGS, LOCC\par
 \noindent\textit{2020 MSC}\quad 81P45, 81P40, 94A17\par}
-{\small
-\let\contentskip\addvspace
-\renewcommand{\addvspace}[1]{\contentskip{.13em plus 1pt}}
-\tableofcontents}
+{\small\tableofcontents}
 \clearpage
+\setlength{\abovedisplayskip}{6.5pt plus 2pt minus 2pt}
+\setlength{\belowdisplayskip}{6.5pt plus 2pt minus 2pt}
+\setlength{\belowdisplayshortskip}{4pt plus 2pt minus 2pt}
 \input{introduction}
 \input{context}
 \input{comparison}
 \input{cost}
 \input{evaluation}
 \input{counting}
+\enlargethispage{0.5\baselineskip}
 \input{additivity}
+\clearpage
+\normalsize
 \input{antisymmetric}
 \input{products}
 \input{rates}
 \input{signed}
 \input{discussion}
-\clearpage
+
 \appendix
 {\small\input{checks}}
 \input{lean}
+\clearpage
 \input{references}
 \end{document}

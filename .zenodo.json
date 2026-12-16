@@ -1,0 +1,39 @@
+{
+  "title": "Pure three-qubit entanglement already needs infinitely many currencies",
+  "upload_type": "publication",
+  "publication_type": "preprint",
+  "version": "2.2.0",
+  "creators": [
+    {
+      "name": "Douglas, Seth",
+      "orcid": "0009-0007-4708-3252"
+    },
+    {
+      "name": "Mghirbi, Nidhal",
+      "orcid": "0009-0005-6534-1118"
+    }
+  ],
+  "description": "Bennett, Popescu, Rohrlich, Smolin and Thapliyal asked whether a finite set of entangled states can reversibly generate all pure states of three parties. We prove that k pure generators of arbitrary finite local dimensions cover at most k members of a one-parameter family of three-qubit Rohrlich states. Thus no finite list suffices. Gu, Wang and Qiu (arXiv:2612.22293v1) prove the same sharp count for nonnegative supply rates, even at fixed joint trace-distance error below one. We allow generators on both sides of each conversion at bounded rates. Only the net rates must match, and they may be signed. We require vanishing trace distance on the entire output and allow collective local operations, unlimited classical communication and sublinear quantum communication. We prove the existence of fully additive, asymptotically continuous measures on pure triples that are monotone on average under local operations and classical communication. Their values on this family coincide, after reparametrization, with the linearly independent curves of Gu, Wang and Qiu. Lean verifies the count, its no-finite-list corollary and the additive-measure theorem, including the formula on the family. The sum of each measure's values on the three Bell links exceeds two, meeting Vrana's criterion. The three links together with GHZ and W fail for every interior member, even with signed exchanges. For a family of antisymmetric purifications we bound the loss on a round trip through any fixed finite list.",
+  "keywords": [
+    "three-qubit entanglement",
+    "reversible entanglement generating set",
+    "MREGS",
+    "LOCC",
+    "entanglement measures",
+    "Lean 4",
+    "formal verification"
+  ],
+  "access_right": "open",
+  "license": "cc-by-4.0",
+  "language": "eng",
+  "notes": "Version 2.2.0 adds a Note added and credit to Gu, Wang and Qiu (arXiv:2612.22293), corrects the status of the joint GHZ and Bell yield on p. 16, and records arXiv:2612.23769",
+  "related_identifiers": [
+    {
+      "identifier": "arXiv:2612.23769",
+      "relation": "isVariantFormOf",
+      "scheme": "arxiv",
+      "resource_type": "publication-preprint"
+    }
+  ],
+  "publication_date": "2026-12-16"
+}

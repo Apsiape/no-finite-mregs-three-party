@@ -2,16 +2,28 @@
 
 Bennett et al.\ reported no known upper bound on the size of an MREGS for more than two parties~\cite[abstract and Sec.~III.B]{bprst}. Linden, Popescu, Schumacher and Westmoreland excluded reversible conversion of GHZ to a combination of Bell pairs. When one party acts, the other two can gain at most as much relative entropy of entanglement as the acting party loses in entropy~\cite[Eq.~(22)]{lpsw}.
 
-Galv\~ao, Plenio and Virmani showed that asymptotic additivity of the relative entropy of entanglement for two-qubit states would rule out GHZ and the three Bell links as an MREGS for three qubits~\cite[Theorem~1 and Sec.~IV]{gpv}. Ac\'{\i}n, Vidal and Cirac excluded this list even with signed balances in higher dimensions, using purifications of entangled edge states with positive partial transpose (PPT). They asked \textquotedblleft whether a finite MREGS exists for three-partite states\textquotedblright~\cite[Eqs.~(7)--(14), (32) and p.~4]{avc}. Under PPT-preserving operations, Ishizaka and Plenio excluded reversible generation of GHZ from W and the Bell links~\cite[Eqs.~(12)--(17)]{ip}. They and Smolin, Verstraete and Winter noted that infinitely many resources might be necessary~\cite[p.~1]{ip}, \cite[p.~1]{svw}. Horodecki et al.~\cite[p.~51]{hhhh} and, in a 2024 preprint, Horodecki, Rudnicki and \.Zyczkowski~\cite[Sec.~III.D, p.~13]{hrz} describe the three-qubit MREGS as unknown. Locators refer to the linked preprints where available.
+Galv\~ao, Plenio and Virmani showed that asymptotic additivity of the relative entropy of entanglement for two-qubit states would rule out GHZ and the three Bell links as an MREGS for three qubits~\cite[Theorem~1 and Sec.~IV]{gpv}. Gu, Wang and Qiu~\cite[Eqs.~(S296)--(S300)]{gwq} give a strict gap between the regularized and single-copy relative entropies of entanglement of a two-qubit marginal of the Galv\~ao--Plenio--Virmani example. Ac\'{\i}n, Vidal and Cirac excluded this list even with signed balances in higher dimensions, using purifications of entangled edge states with positive partial transpose (PPT). They asked \textquotedblleft whether a finite MREGS exists for three-partite states\textquotedblright~\cite[Eqs.~(7)--(14), (32) and p.~4]{avc}. Under PPT-preserving operations, Ishizaka and Plenio excluded reversible generation of GHZ from W and the Bell links~\cite[Eqs.~(12)--(17)]{ip}. They and Smolin, Verstraete and Winter noted that infinitely many resources might be necessary~\cite[p.~1]{ip}, \cite[p.~1]{svw}. Horodecki et al.~\cite[p.~51]{hhhh} and, in a 2024 preprint, Horodecki, Rudnicki and \.Zyczkowski~\cite[Sec.~III.D, p.~13]{hrz} described the three-qubit MREGS problem as open in those accounts. Locators refer to the linked preprints where available.
 
-\clearpage
-\paragraph{One-way communication.}
-On slide~20 of his \hyperref[brandao]{Cambridge talk}, Brand\~ao states that there is no finite MREGS for three qubits when messages follow $A\to B\to C$. His proof sketch (slides~24--31) uses the fact that $C$ cannot send messages back. Tracing out $C$ then leaves a one-way protocol from $A$ to $B$, which preserves extendibility of the $AB$ marginal to any given number of copies of $B$. As Brand\~ao notes on \href{https://web.archive.org/web/20260606224230id_/http://fernandobrandao.org/mregs-cambridge.pdf\#page=34}{slide~34}, general LOCC need not preserve this property. The statement for unrestricted communication on \href{https://web.archive.org/web/20260606224230id_/http://fernandobrandao.org/mregs-cambridge.pdf\#page=35}{slide~35} assumes a conjecture about bipartite mixed states and concerns $3\times3\times2$ systems. Theorem~\ref{thma} allows general LOCC and sublinear quantum communication for three-qubit targets.
+
+\paragraph{Communication restrictions and announcements.}
+On slide~20 of his \hyperref[brandao]{Cambridge talk}, Brand\~ao states that there is no finite MREGS for three qubits when messages follow $A\to B\to C$. His proof sketch (slides~24--31) uses the fact that $C$ cannot send messages back. Tracing out $C$ then leaves a one-way protocol from $A$ to $B$, which preserves extendibility of the $AB$ marginal to any given number of copies of $B$. As Brand\~ao notes on \href{https://web.archive.org/web/20260606224230id_/http://fernandobrandao.org/mregs-cambridge.pdf\#page=34}{slide~34}, general LOCC need not preserve this property. The statement for unrestricted communication on \href{https://web.archive.org/web/20260606224230id_/http://fernandobrandao.org/mregs-cambridge.pdf\#page=35}{slide~35} assumes a conjecture about bipartite mixed states and concerns $3\times3\times2$ systems.
+
+In the 2010 Enlight slides, Brand\~ao and Plenio list an announcement
+by Brand\~ao of an LOCC exclusion for finite sets of three-qubit
+states~\cite[slide~27, item~3]{bp2010}. The slide gives no proof.
+Brand\~ao and Datta~\cite[p.~1 and Ref.~22]{bd2011} refer to a
+manuscript in preparation. See also~\cite[Refs.~18--19]{gwq}. Both~\cite[Sec.~S5]{gwq} and
+Theorem~\ref{thma} allow sublinear quantum communication.
 
 \paragraph{The Rohrlich states.}\label{rohrlich}
 Linden, Popescu, Schumacher and Westmoreland considered~\eqref{stateX} with the parties relabeled. They proposed extracting $h_2(\lambda_-)$ GHZ states and $1-h_2(\lambda_-)$ Bell pairs on $AB$ per copy, where $h_2$ denotes binary entropy~\cite[Eq.~(26) and following paragraph]{lpsw}. Groisman, Linden and Popescu excluded the standard concentration method for this proposal. They stressed that this \textquotedblleft does not however settle the question\textquotedblright~\cite[abstract, Eqs.~(19)--(21) and pp.~6--7]{glp}.
 
-Smolin, Verstraete and Winter achieved the optimal GHZ rate $h_2(\lambda_-)$ with no Bell output. They left open whether the joint yield in their Eq.~(5) is achievable~\cite[Example~10]{svw}. Vrana and Christandl revisited GHZ distillation for the same family~\cite[Eq.~(96) and following paragraph]{vc}. In both papers take the weight of $\ket{\Phi_+}$ to be $\lambda_-$. After relabeling the parties, a bit flip at $C$ and a phase flip at $A$ give~\eqref{stateX}. Theorem~\ref{thma} rules out a finite list for the whole family. Corollary~\ref{symmetry} rules out the proposed reversible exchange at every interior overlap.
+Smolin, Verstraete and Winter achieved the optimal GHZ rate $h_2(\lambda_-)$ with no Bell output. They noted that it was unknown whether the joint yield in their Eq.~(5) was achievable~\cite[Example~10]{svw}. Vrana and Christandl revisited GHZ distillation for the same family~\cite[Eq.~(96) and following paragraph]{vc}. In both papers take the weight of $\ket{\Phi_+}$ to be $\lambda_-$. After relabeling the parties, a bit flip at $C$ and a phase flip at $A$ give~\eqref{stateX}. Gu, Wang and Qiu~\cite[Fig.~1 and Sec.~S6.2]{gwq} exclude that joint
+yield and the reverse formation at the same rates. Their
+Theorem~1 and our Theorem~\ref{thma} give the sharp finite-list count
+on this family. Corollary~\ref{symmetry} rules out even signed exchanges for every $X_d$
+with the three Bell links and any additional generators that are individually
+invariant up to local unitaries under the swap of $B$ and $C$.
 
 \subsection{Which measures distinguish the states?}
 
@@ -22,9 +34,9 @@ Jensen and Vrana study exact outputs with a constraint on success probability~\c
 
 For Vrana's family the smoothed limits of Bug\'ar are weighted sums of marginal entropies~\cite[Corollary~4.7 and Remark~4.8]{bugar}. Multipartite squashed entanglement also reduces to local entropies here. Every extension of a pure state factors, so the conditional multipartite information in Yang et al.~\cite[Definition~3, Eq.~(29)]{sq} equals $S_A+S_B+S_C$. All such linear combinations agree with the Bell rates in Section~\ref{intro}.
 
-Vrana characterized assisted vanishing-error rates between pure states by normalized, fully additive, asymptotically continuous measures monotone on average under LOCC~\cite[Theorem~1.1]{vdual}. The explicit three-party examples he gives on page~16 are marginal entropies. He asks for a measure whose three Bell values sum to a number other than two. Corollary~\ref{bells} answers this question for every $1<p<2$.
+Vrana characterized assisted vanishing-error rates between pure states by normalized, fully additive, asymptotically continuous measures monotone on average under LOCC~\cite[Theorem~1.1]{vdual}. The explicit three-party examples he gives on page~16 are marginal entropies. Vrana asks for a normalized measure in this class whose values on the three Bell links sum to a number other than two~\cite[p.~16]{vdual}. Corollary~\ref{bells} gives such a measure for each $1<p<2$.
 
-\clearpage
+
 \subsection{What can be recovered?}
 
 Failure of exact rate balance leaves a quantitative question. How many copies can be recovered if all that passes between the protocols is a product of generators? For an integer $D\ge3$, let $C$ store an unordered pair from $1,\dots,D$ and set

@@ -1,5 +1,5 @@
 set -eu
-TC_DIR=/home/lean/.elan/toolchains/leanprover--lean4---v4.35.0
+TC_DIR="${ELAN_HOME:-$HOME/.elan}/toolchains/leanprover--lean4---v4.35.0"
 if [[ -x "$PWD/.lake/sdk/bin/lean" ]]; then TC_DIR="$PWD/.lake/sdk"; fi
 export PATH="$PWD/.lake/bin:$TC_DIR/bin:/usr/local/bin:/usr/bin:/bin"
 export HOME="$PWD/.lake/home" TMPDIR="$PWD/.lake/tmp" LEAN_NUM_THREADS=1
